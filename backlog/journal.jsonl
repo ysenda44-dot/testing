@@ -1110,3 +1110,4 @@
 {"at": "2026-11-30T22:11:17+00:00", "event": "add", "id": "wl_79763196", "title": "PR #6（MIYAZU MIKKE 宮津市イベント検索サイト）をレビューして ready にするか判断する", "source": "github"}
 {"at": "2026-11-30T22:11:20+00:00", "event": "harvest", "added": 1, "sources": ["inbox", "github", "git", "conversation-logs"], "unreachable": ["gmail", "calendar", "notion", "drive"], "note": "INBOX empty. PR #6 crossed 7 days stale (last update 2026-11-23T03:19Z) -> captured as wl_79763196 (ask, stalled). PRs #1/#3/#4/#5 already tracked; #2 is the system's own branch. Closed PR #7 branch has no commits after close -> skipped. No open issues. Session logs: only this firing's own. GitHub read via gh api (no mcp__github__ tools)."}
 {"at": "2026-11-30T22:11:20+00:00", "event": "heartbeat", "agent": "harvester", "phase": "end", "note": ""}
+{"at": "2026-11-30T22:41:07+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "start", "note": "scheduled run"}
