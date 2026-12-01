@@ -114,7 +114,14 @@ considered message.
   `origin/<branch>`, so `git checkout <branch>` fails with "pathspec did not
   match". Run `git config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'`
   before fetching; ordinary git works after that. See `ops/routines.md`.
-- A scheduled firing HAS the GitHub MCP tools; it does NOT have Gmail,
+- **GitHub from a firing is `gh api` (REST) via Bash, not `mcp__github__*`.**
+  The org's built-in GitHub MCP server was retired on 2026-11-30; only
+  `subscribe_pr_activity`/`unsubscribe_pr_activity` survive. GraphQL is
+  refused, so `gh pr`/`gh issue` porcelain fails — use e.g.
+  `gh api repos/ysenda44-dot/testing/pulls?state=open`. The `tools:` lines in
+  `.claude/agents/*.md` still name the dead tools; rewriting them is
+  wl_9ebec488 (`ask`). Confirmed by the 2026-11-30 distiller and harvester
+  runs. A firing does NOT have Gmail,
   Calendar, Drive or Notion tool access — though `ListConnectors` shows all
   four `connected: true` at the org level, just `enabledInChat: false` for
   the Routine's own session (confirmed by the 2026-09-06 executor run). That

@@ -48,7 +48,7 @@ established empirically what a fired session actually has:
 
 | tool surface | available to a firing |
 |---|---|
-| GitHub MCP (`mcp__github__*`) | **yes** |
+| GitHub MCP (`mcp__github__*`) | **no** — retired 2026-11-30; use `gh api` (REST) |
 | git, python, the repo | yes |
 | Gmail | no |
 | Google Calendar | no |
@@ -65,7 +65,7 @@ What this costs, concretely:
 
 - `prioritizer` — nothing. It only reads `backlog/` and git.
 - `distiller` — nothing. It reads session logs and git.
-- `executor` — nothing structural. It has GitHub MCP, so it *can* open its
+- `executor` — nothing structural. It has `gh api`, so it *can* open its
   own draft PR per item rather than piling every item onto PR #2.
 - `harvester` — the mailbox half of its sweep. Stalled GitHub work (its
   highest-yield source), `INBOX.md`, session logs and local git all work.
