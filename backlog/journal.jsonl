@@ -1151,3 +1151,4 @@
 {"at": "2026-12-03T22:40:28+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-03T22:41:01+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "no triage needed; 11/11 blocked on human decisions; PR#1-6 all still open"}
 {"at": "2026-12-04T00:20:29+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-04T00:20:37+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: nothing ready/in_progress (11 items blocked)"}
