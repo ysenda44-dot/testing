@@ -1198,3 +1198,4 @@
 {"at": "2026-12-07T22:10:47+00:00", "event": "heartbeat", "agent": "harvester", "phase": "end", "note": "0 added"}
 {"at": "2026-12-07T22:40:24+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-07T22:40:39+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "no inbox; 11 blocked on human decisions; no changes"}
+{"at": "2026-12-08T00:20:22+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
