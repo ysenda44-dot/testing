@@ -1213,3 +1213,4 @@
 {"at": "2026-12-09T00:20:26+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-09T00:20:35+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: no ready/in_progress auto/propose items"}
 {"at": "2026-12-09T05:20:23+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-09T05:20:33+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: nothing triaged (auto/propose/ask)"}
