@@ -1249,3 +1249,4 @@
 {"at": "2026-12-12T00:20:38+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-12T00:20:49+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: nothing ready/in_progress; all 11 items blocked"}
 {"at": "2026-12-12T05:20:24+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-12T05:20:31+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty (auto/propose)"}
