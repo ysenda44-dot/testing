@@ -1283,3 +1283,4 @@
 {"at": "2026-12-14T22:40:30+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-14T22:40:54+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "no-op: inbox empty, 11/11 blocked on human decisions, no blocker resolved (PR #1-#6 still open/unmerged); 10th consecutive no-op, executor idle 14/14 runs this week"}
 {"at": "2026-12-15T00:20:34+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-15T00:20:40+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty (auto/propose)"}
