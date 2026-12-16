@@ -1297,3 +1297,4 @@
 {"at": "2026-12-16T00:20:31+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-16T00:20:41+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: nothing ready/in_progress"}
 {"at": "2026-12-16T05:20:38+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-16T05:20:48+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: all 11 items blocked on human decisions"}
