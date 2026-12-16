@@ -1,0 +1,4 @@
+<script type="text/plain" id="sq20-links">
+[shopList]
+
+</script>
