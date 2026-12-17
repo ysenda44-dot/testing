@@ -1,0 +1,102 @@
+<script type="text/plain" id="sq20-faq-en">
+[Q]
+Why has the Soraca service been suspended?
+[A]
+A system failure has occurred in Soraca, so we have temporarily suspended the service.
+Please note that this issue does not involve any unauthorized external access or leak of personal information.
+While the service is suspended, you cannot use Soraca, including member registration and login.
+We apologize for the inconvenience.
+[Q]
+When will the Soraca service resume?
+[A]
+The resumption date has not yet been decided. We will let you know as soon as it is confirmed.
+[Q]
+Will the point transfer period from the KIX-ITM Card to Soraca and the 35x campaign period be extended?
+[A]
+Yes. In consideration of the Soraca service suspension, we will extend the point transfer period.
+We will also extend the period of the 35x campaign for point transfers in the same way.
+We will announce the new deadline as soon as it is decided.
+[Q]
+Can I transfer my KIX-ITM Card points to Soraca during the suspension?
+[A]
+Point transfers cannot be processed during the suspension. Please complete the procedure after the service resumes. Your points will not expire as long as you complete the transfer by the extended transfer deadline.
+[Q]
+Can I receive member benefits with my KIX-ITM Card during the suspension?
+[A]
+Yes. You can use member benefits at participating stores and parking facilities by presenting your KIX-ITM Card.
+[Q]
+Can I still use the tickets and gift certificates I exchanged for points with my KIX-ITM Card?
+[A]
+Yes. Paper gift certificates, vouchers, and tickets that you have already exchanged and hold can continue to be used until the "expiration date" printed on the certificate or in the notice.
+[Q]
+Where can I check my KIX-ITM Card point balance?
+[A]
+To check your point balance, please contact the KIX-ITM Card Call Center.
+<Information required when contacting us>
+1. KIX-ITM Card number (8 digits)
+2. Your name
+3. Your registered email address
+[KIX-ITM Card Call Center] 072-455-2092
+(Hours: open every day, 9:00–17:00 Japan time)
+[Q]
+Can I use the member discount on parking fees?
+[A]
+Yes. The member parking discount is available at Kansai International Airport (KIX) and Osaka International Airport (ITM).
+When using it, please present (scan) the substitute membership card (QR code) shown on this page at the payment machine in the parking facility.
+* Kobe Airport (UKB) is not eligible.
+* Parking discount coupons exchanged for points cannot be used during the suspension.
+[Q]
+Can I use member benefits at stores?
+[A]
+Yes. You can use member benefits at participating stores.
+When using them, please present the substitute membership card (QR code) shown on this page.
+Please check the list below for participating stores and benefit details.
+▶ [List of Participating Stores & Benefits] {shopList}
+* Shopping discount coupons exchanged for points cannot be used during the suspension.
+[Q]
+Will I receive stamps for purchases made during the service suspension?
+[A]
+Yes. If you make purchases at participating stores during the suspension, you can apply through the receipt application form, and points will be awarded retroactively after the service resumes. Participating stores are those displaying the Soraca stamp-eligible store sticker.
+Please keep your purchase receipt and apply using the form below. After reviewing your application, we will award points equivalent to the stamps normally granted, based on your purchase amount and membership rank.
+<Notes>
+* Application deadline: within 30 days of your store visit
+▶ [Receipt Application Form] https://area11.smp.ne.jp/area/is?SMPFORM=nin-nfodl-23f8c451f04321077cd11d911430ffdc
+[Q]
+Under what conditions are stamps awarded during the suspension?
+[A]
+Stamps are normally awarded automatically when you present your membership card (QR code), but during the suspension they are awarded upon application through the receipt application form. Points will be awarded after the service resumes.
+[Q]
+Will I receive points for flights taken during the service suspension?
+[A]
+Yes. For flights you take during the suspension, you can apply through the boarding pass upload form, and points will be awarded retroactively after the service resumes.
+Please keep your boarding pass and apply using the form below.
+After reviewing your application, we will award points based on the distance and your membership rank.
+<Notes>
+* Application deadline: within 30 days of the boarding date
+▶ [Boarding Pass Upload Form] https://area11.smp.ne.jp/area/is?SMPFORM=nin-nfodm-78d971018f0edcc5af8a5ebf2bf1aa5b
+[Q]
+Which flights are eligible for points?
+[A]
+Flights departing from or arriving at the three Kansai airports (KIX, ITM, and UKB) are eligible.
+<Important notes>
+* Only flights on which the member personally travels are eligible.
+* Points are awarded for [up to 2 flights per day].
+* Flights departing from or arriving at Terminal 2 (T2) at Kobe Airport are not eligible.
+* Simple connections (transits) on the same flight number are not eligible.
+[Q]
+How many points do I earn for one flight in Flight Registration?
+[A]
+You earn a fixed 40 points for all ranks, plus distance-based points according to your membership rank.
+* Bronze: Short-distance flights 45 pts / Medium- and long-distance flights 55 pts
+* Silver: Short-distance flights 50 pts / Medium- and long-distance flights 70 pts
+* Gold: Short-distance flights 55 pts / Medium- and long-distance flights 85 pts
+▶ [Distance categories are here] https://www.kansai-airport.or.jp/flight/distance-categories
+[Q]
+What happens to my membership rank during the service suspension?
+[A]
+The suspension period is not included in the rank evaluation and renewal period. Your rank from before the suspension will be maintained as is. We apologize for the inconvenience.
+[Q]
+Can I continue to use the account and points I registered before the suspension?
+[A]
+Yes. Your member information and point balance continue to be stored, and you can use them as they are after the service resumes.
+</script>
