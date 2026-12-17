@@ -1316,3 +1316,4 @@
 {"at": "2026-12-17T00:21:32+00:00", "event": "outcome", "id": "wl_e383aa8d", "title": "PR #8（Soraca会員優待 店舗一覧）の空港リンクのドメインを確認する", "result": "blocked", "note": "3 domains verified official via web search (direct fetch 403 by network policy). Current PR #8 head 8873d60 removed all hrefs, so the check is moot for the current file; PR body is stale. Remaining: human decides whether link removal was intended and whether to mark ready.", "ref": "https://github.com/ysenda44-dot/testing/pull/8"}
 {"at": "2026-12-17T00:21:38+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": ""}
 {"at": "2026-12-17T05:20:29+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-17T05:20:37+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: nothing ready/in_progress; 13 items blocked"}
