@@ -3,7 +3,7 @@
 Why has the Soraca service been suspended?
 [A]
 A system failure has occurred in Soraca, so we have temporarily suspended the service.
-Please note that this failure was not caused by any leak of customers' personal information.
+Please note that this issue does not involve any unauthorized external access or leak of personal information.
 While the service is suspended, you cannot use Soraca, including member registration and login.
 We apologize for the inconvenience.
 [Q]
