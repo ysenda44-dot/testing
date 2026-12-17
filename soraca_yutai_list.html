@@ -108,7 +108,103 @@ line-height:1.5;
 .soraca-none{
 color:#9aa7b0;
 }
+[hidden]{
+display:none !important;
+}
+.soraca-filter{
+margin:1.5em 0 2em;
+padding:1em 1.25em;
+background-color:#f3f8fb;
+border-radius:12px;
+}
+.soraca-filter-tabs{
+display:flex;
+border-bottom:2px solid #c9d3da;
+margin-bottom:1em;
+}
+.soraca-filter-tabs button{
+flex:1;
+padding:.7em .5em;
+background:none;
+border:none;
+border-bottom:3px solid transparent;
+margin-bottom:-2px;
+font-size:15px;
+font-weight:bold;
+color:#5b6b76;
+cursor:pointer;
+}
+.soraca-filter-tabs button.is-active{
+color:#0e2a3b;
+border-bottom-color:#00b4e6;
+}
+.soraca-filter-row{
+display:flex;
+flex-wrap:wrap;
+align-items:flex-end;
+gap:.75em 1.25em;
+margin-top:.75em;
+}
+.soraca-filter-field{
+display:flex;
+flex-direction:column;
+gap:.25em;
+font-size:13px;
+color:#5b6b76;
+}
+.soraca-filter-field select,.soraca-filter-field input{
+min-width:12em;
+padding:.5em .7em;
+border:1px solid #c9d3da;
+border-radius:8px;
+background-color:#fff;
+font-size:15px;
+color:#0e2a3b;
+}
+.soraca-filter-field select:disabled{
+background-color:#eef1f3;
+color:#9aa7b0;
+}
+.soraca-filter-search{
+flex:1;
+}
+.soraca-filter-search input{
+width:100%;
+}
+.soraca-filter-check{
+display:flex;
+align-items:center;
+gap:.4em;
+font-size:14px;
+color:#0e2a3b;
+cursor:pointer;
+}
+.soraca-filter-check input{
+width:18px;
+height:18px;
+}
+.soraca-filter-count{
+margin-left:auto;
+font-weight:bold;
+color:#0e2a3b;
+}
+.soraca-empty{
+padding:2em;
+text-align:center;
+color:#5b6b76;
+}
 @media (max-width:767px){
+.soraca-filter-tabs button{
+font-size:13px;
+padding:.7em .2em;
+white-space:nowrap;
+}
+.soraca-filter-field{
+flex:1 1 100%;
+}
+.soraca-filter-field select{
+width:100%;
+}
 .tbl-soraca-wrap{
 overflow-x:visible;
 }
@@ -162,12 +258,15 @@ display:none;
 <div class="soraca-list">
 <p>関西国際空港・大阪国際空港（伊丹空港）・神戸空港のSoraca対象店舗の一覧です。<span class="soraca-benefit">ピンク色</span>の優待特典がある店舗では、お会計時にSoracaの会員証（QR）をご提示いただくと特典を受けられます。</p>
 <p class="reminder">※「保安検査前」のお店は、飛行機に搭乗されないお客さまもご利用いただけます。「保安検査後」のお店は、飛行機にご搭乗のお客さまのみご利用いただけます。<br>※2026年12月17日時点の情報です。</p>
+<div class="soraca-filter-mount"></div>
 <nav class="soraca-toc" aria-label="空港とカテゴリから探す"><ul>
 <li><a class="soraca-toc-airport" href="#kix">関西国際空港</a><span class="soraca-toc-cats"><a href="#kix-restaurant">レストラン</a><a href="#kix-shop">ショップ</a><a href="#kix-service">サービス</a></span></li>
 <li><a class="soraca-toc-airport" href="#itm">大阪国際空港（伊丹空港）</a><span class="soraca-toc-cats"><a href="#itm-restaurant">レストラン</a><a href="#itm-shop">ショップ</a><a href="#itm-service">サービス</a></span></li>
 <li><a class="soraca-toc-airport" href="#ukb">神戸空港</a><span class="soraca-toc-cats"><a href="#ukb-restaurant">レストラン</a><a href="#ukb-shop">ショップ</a><a href="#ukb-service">サービス</a></span></li>
 </ul></nav>
+<div class="soraca-airport" data-airport="kix">
 <h2 class="heading-subtitle" id="kix">関西国際空港</h2>
+<section class="soraca-section" data-airport="kix" data-cat="restaurant">
 <h3 class="heading-subtitle" id="kix-restaurant">レストラン</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -180,397 +279,397 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="1">
             <th colspan="4" scope="colgroup">第1ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="1" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="スターバックス コーヒー 1Fサウスゲート店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d020">スターバックス コーヒー 1Fサウスゲート店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="1" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="ドトールコーヒーショップ関西国際空港1階ノースゲート店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d031">ドトールコーヒーショップ関西国際空港1階ノースゲート店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="2">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="カレーハウス サンマルコ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d074">カレーハウス サンマルコ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">カレー・オムライス 50円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="どうとんぼり神座">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d078">どうとんぼり神座</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ラーメン 100円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="まいどおおきに食堂 関空食堂">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d077">まいどおおきに食堂 関空食堂</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1,500円以上で対象飲料無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="たこ焼割烹 たこ昌">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d076">たこ焼割烹 たこ昌</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="自家製麺 杵屋麦丸">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d075">自家製麺 杵屋麦丸</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="元気商店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d094">元気商店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="大阪天満 すし処西屋">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d091">大阪天満 すし処西屋</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="551HORAI">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d088">551HORAI</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="とんかつ和幸 恵亭">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d089">とんかつ和幸 恵亭</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="スターバックス コーヒー 関西国際空港2階店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d086">スターバックス コーヒー 関西国際空港2階店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="COLOSSEO">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d085">COLOSSEO</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">飲食代 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="そば処 そじ坊">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d084">そば処 そじ坊</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="すき家">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d087">すき家</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ドリンク(M)1杯無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="ル・パン神戸北野">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d102">ル・パン神戸北野</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="2" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="日本橋 天丼 金子半之助">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d108">日本橋 天丼 金子半之助</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">対象の天丼ご注文で味噌汁無料</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="3">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="3" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="COCO&#x27;S Airport Dining">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d083">COCO'S Airport Dining</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">飲食代 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="3" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="PRONTO LCCターミナル店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d015">PRONTO LCCターミナル店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">食事代 10%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="4">
             <th colspan="4" scope="colgroup">エアロプラザ 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="4" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="和彩 「花ざと」">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d063">和彩 「花ざと」</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">飲食10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="4" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="中華料理 桃李">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d055">中華料理 桃李</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">飲食10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="4" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="オールデイ ダイニング 「ザ・ブラッスリー 」">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d013">オールデイ ダイニング 「ザ・ブラッスリー 」</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">飲食10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="4" data-terminal="エアロプラザ" data-stamp="1" data-benefit="0" data-name="PRONTO エアロプラザ店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d008">PRONTO エアロプラザ店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="4" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="ZETTERIA">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d106">ZETTERIA</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">お食事代 50円引き</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="5">
             <th colspan="4" scope="colgroup">エアロプラザ 3F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="5" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="なか卯">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d070">なか卯</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">指定ドリンク1杯無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="5" data-terminal="エアロプラザ" data-stamp="1" data-benefit="0" data-name="劉家 西安刀削麵">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d107">劉家 西安刀削麵</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="5" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="オリーブの丘">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d105">オリーブの丘</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">パスタ大盛無料</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="6">
             <th colspan="4" scope="colgroup">エアロプラザ 11F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="6" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="鉄板焼 「銀杏」">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d062">鉄板焼 「銀杏」</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">飲食10%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="7">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査後（国内線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="7" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="サンマルクカフェ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d079">サンマルクカフェ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ドリンク 50円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="7" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="ぼてぢゅう1946">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d081">ぼてぢゅう1946</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="7" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="Japan Traveling Restaurant® by BOTEJYU®">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d082">Japan Traveling Restaurant® by BOTEJYU®</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 10%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="8">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査後（国内線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="8" data-terminal="第2ターミナル" data-stamp="1" data-benefit="0" data-name="あずさ珈琲">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d109">あずさ珈琲</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="8" data-terminal="第2ターミナル" data-stamp="1" data-benefit="0" data-name="かごの屋">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d110">かごの屋</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="8" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="ラーメンBOX">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d123">ラーメンBOX</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">10％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="8" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="ごっつええ本舗">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d122">ごっつええ本舗</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">10％割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="9">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="神座Premium 関西空港店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d116">神座Premium 関西空港店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ラーメン 100円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIEFEL">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d009">KIEFEL</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">コーヒー 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="結び屋 火の音水の音">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d066">結び屋 火の音水の音</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1,500円以上で対象飲料無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="ESPRESSO＆BAKERY">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d068">ESPRESSO＆BAKERY</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="È PRONTO">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d069">È PRONTO</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="日本の食堂">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d098">日本の食堂</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1,500円以上で対象飲料無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="☆Soup">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d095">☆Soup</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">全商品 15%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="SEGAFREDO CAFFE">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d096">SEGAFREDO CAFFE</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="築地孫右衛門 関西国際空港店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d097">築地孫右衛門 関西国際空港店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="MENSHO">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d101">MENSHO</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX BEER">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d093">KIX BEER</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">クラフトビール 15%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="PRONTO ターミナル1店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d100">PRONTO ターミナル1店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="OnigiriBurger">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d092">OnigiriBurger</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1会計1ソフトドリンク無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="Cafe &amp; Bar 和 SAKURA">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d099">Cafe &amp; Bar 和 SAKURA</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="カフェ ディオール BY アンヌ＝ソフィー・ピック">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d104">カフェ ディオール BY アンヌ＝ソフィー・ピック</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="Crystal Jade 翡翠拉麺小籠包">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d112">Crystal Jade 翡翠拉麺小籠包</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="フレッシュ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d118">フレッシュ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="タリーズコーヒー">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d121">タリーズコーヒー</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="釜めしとお抹茶 紬">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d120">釜めしとお抹茶 紬</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="KOBIST">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d119">KOBIST</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="鳥匠">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d115">鳥匠</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="佐海屋">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d113">佐海屋</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="海老一">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d114">海老一</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="9" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="バーガーキング">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d117">バーガーキング</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="10">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="10" data-terminal="第2ターミナル" data-stamp="1" data-benefit="0" data-name="nana&#x27;s green tea">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d010">nana's green tea</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="10" data-terminal="第2ターミナル" data-stamp="1" data-benefit="0" data-name="日本のごちそう">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/dine/d054">日本のごちそう</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -579,6 +678,8 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+<section class="soraca-section" data-airport="kix" data-cat="shop">
 <h3 class="heading-subtitle" id="kix-shop">ショップ</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -591,259 +692,259 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="11">
             <th colspan="4" scope="colgroup">第1ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="11" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="スカイショップタウン">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s106">スカイショップタウン</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="12">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="12" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="関西旅日記 第1ターミナル国内ロビー店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s161">関西旅日記 第1ターミナル国内ロビー店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="12" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="ココカラファイン関空店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s134">ココカラファイン関空店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会計 10%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="13">
             <th colspan="4" scope="colgroup">第1ターミナル 4F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="13" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="gowell select">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s167">gowell select</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">トラベル用品 5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="14">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="14" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="関西旅日記 第2ターミナル国内ロビー店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s017">関西旅日記 第2ターミナル国内ロビー店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="14" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="ココカラファイン（関西旅日記内）ショップ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s064">ココカラファイン（関西旅日記内）ショップ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="15">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査後（国内線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="15" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="関西旅日記 第1ターミナル国内ゲート店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s135">関西旅日記 第1ターミナル国内ゲート店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="16">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査後（国内線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="16" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="関西旅日記 第2ターミナル国内ゲート店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s105">関西旅日記 第2ターミナル国内ゲート店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="17">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX DUTY FREE 北ウイング中間店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s034">KIX DUTY FREE 北ウイング中間店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX DUTY FREE 北ウイング先端店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s138">KIX DUTY FREE 北ウイング先端店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX DUTY FREE 南ウイング中間店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s033">KIX DUTY FREE 南ウイング中間店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX DUTY FREE 南ウイング先端店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s037">KIX DUTY FREE 南ウイング先端店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="SOUVENIR 関西旅日記 北ウイング店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s086">SOUVENIR 関西旅日記 北ウイング店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="SOUVENIR 関西旅日記 南ウイング店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s118">SOUVENIR 関西旅日記 南ウイング店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="TASTE OF KANSAI 関西旅日記">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s146">TASTE OF KANSAI 関西旅日記</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX DUTY FREE">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s147">KIX DUTY FREE</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">店頭3％割引・WEB3%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="TASTE OF JAPAN 関西旅日記 第1ターミナル店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s189">TASTE OF JAPAN 関西旅日記 第1ターミナル店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="AAS HOBBY SHOP">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s111">AAS HOBBY SHOP</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="Anime hunt">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s142">Anime hunt</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一部商品 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="Japan Tech">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s151">Japan Tech</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一部商品 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="MIKIHOUSE">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s157">MIKIHOUSE</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一部商品 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="カナディアンモーニング アンド トコー">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s145">カナディアンモーニング アンド トコー</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">トラベル用品 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="いっぴんさん。">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s143">いっぴんさん。</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一部商品 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="UNIQLO">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s190">UNIQLO</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="べっぴんさん。">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s194">べっぴんさん。</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="マツモトキヨシ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s196">マツモトキヨシ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="福寿園">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s195">福寿園</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="ユニバーサル・スタジオ・ストア">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s193">ユニバーサル・スタジオ・ストア</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="サクラボヤージュ アンド トコー">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s192">サクラボヤージュ アンド トコー</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">旅行用品 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="17" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="カワイイ バズ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s191">カワイイ バズ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="18">
             <th colspan="4" scope="colgroup">第1ターミナル 3F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="18" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX DUTY FREE Arrival Shop North">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s170">KIX DUTY FREE Arrival Shop North</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="18" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="KIX DUTY FREE Arrival Shop South">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s113">KIX DUTY FREE Arrival Shop South</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="19">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="19" data-terminal="第2ターミナル" data-stamp="1" data-benefit="0" data-name="TASTE OF JAPAN 関西旅日記 第2ターミナル店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s018">TASTE OF JAPAN 関西旅日記 第2ターミナル店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="19" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="ココカラファイン関空第2ターミナル出国店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s062">ココカラファイン関空第2ターミナル出国店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="19" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="Daily SKY">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s008">Daily SKY</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="19" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="いっぴんさん。マルシェ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s160">いっぴんさん。マルシェ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="19" data-terminal="第2ターミナル" data-stamp="1" data-benefit="0" data-name="TRK Duty Free Shop">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s141">TRK Duty Free Shop</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="20">
             <th colspan="4" scope="colgroup">第2ターミナル 2F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="20" data-terminal="第2ターミナル" data-stamp="1" data-benefit="0" data-name="TRK ARRIVAL Duty Free Shop">
             <td class="col-name" data-label="店舗名"><a href="https://www.kansai-airport.or.jp/shop/s159">TRK ARRIVAL Duty Free Shop</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -852,6 +953,8 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+<section class="soraca-section" data-airport="kix" data-cat="service">
 <h3 class="heading-subtitle" id="kix-service">サービス</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -864,187 +967,187 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="21">
             <th colspan="4" scope="colgroup">第1ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="21" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="JALエービーシー">
             <td class="col-name" data-label="店舗名">JALエービーシー</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一般宅配料金100円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="21" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="トラベレックス国際線到着ロビー中央店">
             <td class="col-name" data-label="店舗名">トラベレックス国際線到着ロビー中央店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">外貨両替 優遇レート</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="21" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="トラベレックス国際線到着ロビー南店">
             <td class="col-name" data-label="店舗名">トラベレックス国際線到着ロビー南店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">外貨両替 優遇レート</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="21" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="KIX CURRENCY EXCHANGE 国際線到着エリア1階北店">
             <td class="col-name" data-label="店舗名">KIX CURRENCY EXCHANGE 国際線到着エリア1階北店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">割引レート適用</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="22">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="22" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="トラベレックス関西空港駅店">
             <td class="col-name" data-label="店舗名">トラベレックス関西空港駅店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">外貨両替 優遇レート</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="23">
             <th colspan="4" scope="colgroup">第1ターミナル 4F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="23" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="トラベレックス国際線出発ロビー南店">
             <td class="col-name" data-label="店舗名">トラベレックス国際線出発ロビー南店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">外貨両替 優遇レート</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="23" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="KIX CURRENCY EXCHANGE 国際線出発エリア4階北店">
             <td class="col-name" data-label="店舗名">KIX CURRENCY EXCHANGE 国際線出発エリア4階北店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">割引レート適用</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="23" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="海外旅行保険カウンター（損保ジャパン・三井住友海上・東京海上日動）">
             <td class="col-name" data-label="店舗名">海外旅行保険カウンター（損保ジャパン・三井住友海上・東京海上日動）</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上契約で粗品進呈</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="24">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="24" data-terminal="第2ターミナル" data-stamp="0" data-benefit="1" data-name="KIX CURRENCY EXCHANGE 第二ターミナルビル店">
             <td class="col-name" data-label="店舗名">KIX CURRENCY EXCHANGE 第二ターミナルビル店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">割引レート適用</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="24" data-terminal="第2ターミナル" data-stamp="0" data-benefit="1" data-name="グローバルWiFi 出発口カウンター">
             <td class="col-name" data-label="店舗名">グローバルWiFi 出発口カウンター</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">レンタル料金1日100円割引等</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="25">
             <th colspan="4" scope="colgroup">エアロプラザ 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="25" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="ホテル日航関西空港">
             <td class="col-name" data-label="店舗名">ホテル日航関西空港</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">特別宿泊料金</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="26">
             <th colspan="4" scope="colgroup">エアロプラザ 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="26" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="KIXエアポート カフェラウンジ NODOKA">
             <td class="col-name" data-label="店舗名">KIXエアポート カフェラウンジ NODOKA</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">各種料金 30%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="26" data-terminal="エアロプラザ" data-stamp="1" data-benefit="0" data-name="佐川急便 エアロプラザ2階">
             <td class="col-name" data-label="店舗名">佐川急便 エアロプラザ2階</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="27">
             <th colspan="4" scope="colgroup">エアロプラザ 3F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="27" data-terminal="エアロプラザ" data-stamp="1" data-benefit="1" data-name="ファーストキャビン関西空港">
             <td class="col-name" data-label="店舗名">ファーストキャビン関西空港</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">当日宿泊価格 300円割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="28">
             <th colspan="4" scope="colgroup">1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="1" data-benefit="0" data-name="LIMON WELCOME DESK">
             <td class="col-name" data-label="店舗名">LIMON WELCOME DESK</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="0" data-benefit="1" data-name="トヨタレンタカー">
             <td class="col-name" data-label="店舗名">トヨタレンタカー</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">料金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="0" data-benefit="1" data-name="ニッポンレンタカー">
             <td class="col-name" data-label="店舗名">ニッポンレンタカー</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">料金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="0" data-benefit="1" data-name="日産レンタカー">
             <td class="col-name" data-label="店舗名">日産レンタカー</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">料金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="0" data-benefit="1" data-name="オリックスレンタカー">
             <td class="col-name" data-label="店舗名">オリックスレンタカー</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">料金 10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="0" data-benefit="1" data-name="タイムズカー">
             <td class="col-name" data-label="店舗名">タイムズカー</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">料金10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="1" data-benefit="1" data-name="ＪＡＬエービーシー (宅配) 1階">
             <td class="col-name" data-label="店舗名">ＪＡＬエービーシー (宅配) 1階</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一般宅配料金100円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="1" data-benefit="1" data-name="ＪＡＬエービーシー (一時預かり) 1階">
             <td class="col-name" data-label="店舗名">ＪＡＬエービーシー (一時預かり) 1階</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一般宅配料金100円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="28" data-terminal="" data-stamp="1" data-benefit="1" data-name="ＪＡＬエービーシー(ラッピング)1階">
             <td class="col-name" data-label="店舗名">ＪＡＬエービーシー(ラッピング)1階</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一般宅配料金100円割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="29">
             <th colspan="4" scope="colgroup">4F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="29" data-terminal="" data-stamp="1" data-benefit="1" data-name="ＪＡＬエービーシー（ラッピング）4階">
             <td class="col-name" data-label="店舗名">ＪＡＬエービーシー（ラッピング）4階</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一般宅配料金100円割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="30">
             <th colspan="4" scope="colgroup">第1ターミナル 3F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="30" data-terminal="第1ターミナル" data-stamp="0" data-benefit="1" data-name="KIX CURRENCY EXCHANGE 国際線出発エリア3階店">
             <td class="col-name" data-label="店舗名">KIX CURRENCY EXCHANGE 国際線出発エリア3階店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">割引レート適用</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="30" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="SOUTH LOUNGE">
             <td class="col-name" data-label="店舗名">SOUTH LOUNGE</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -1053,7 +1156,11 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+</div>
+<div class="soraca-airport" data-airport="itm">
 <h2 class="heading-subtitle" id="itm">大阪国際空港（伊丹空港）</h2>
+<section class="soraca-section" data-airport="itm" data-cat="restaurant">
 <h3 class="heading-subtitle" id="itm-restaurant">レストラン</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -1066,217 +1173,217 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="31">
             <th colspan="4" scope="colgroup">北ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="31" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="上島珈琲店">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/ueshima-coffee">上島珈琲店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="32">
             <th colspan="4" scope="colgroup">中央ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="32" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="Massa">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/massa">Massa</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="32" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="吉野家">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/yoshinoya">吉野家</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="33">
             <th colspan="4" scope="colgroup">中央ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="33" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="さち福やCAFÉ">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/sachifukuya">さち福やCAFÉ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ソフトドリンク1杯サービス</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="33" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="美々卯">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/mimiu">美々卯</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="33" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="丸福珈琲店">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/marufuku">丸福珈琲店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="33" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="がんこ">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/ganko">がんこ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="33" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="ル・パン神戸北野">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/lepan">ル・パン神戸北野</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">購入代金 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="33" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="STEAK &amp; BURGER Cafe NICK STOCK">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/nickstock">STEAK &amp; BURGER Cafe NICK STOCK</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="34">
             <th colspan="4" scope="colgroup">中央ターミナル 3F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="34" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="四川担々麺と大阪エアポートビール Lei can ting">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/leicanting">四川担々麺と大阪エアポートビール Lei can ting</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="34" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="大阪お好み焼『清十郎』">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/seijyuro">大阪お好み焼『清十郎』</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">10％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="34" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="名代とんかつ かつくら 京都三条">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/katsukura">名代とんかつ かつくら 京都三条</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">10％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="34" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="まぐろ屋 ゑびす">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/ebisu">まぐろ屋 ゑびす</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">10％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="34" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="大阪エアポートワイナリー">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/osaka-airport-winery">大阪エアポートワイナリー</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="34" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="DEAN＆DELUCA CAFE">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/dean-and-deluca">DEAN＆DELUCA CAFE</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="35">
             <th colspan="4" scope="colgroup">中央ターミナル 4F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="35" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="NORTHSHORE CAFE&amp;DINING">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/northshore">NORTHSHORE CAFE&amp;DINING</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="36">
             <th colspan="4" scope="colgroup">南ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="36" data-terminal="南ターミナル" data-stamp="1" data-benefit="0" data-name="551蓬莱">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/horai_south">551蓬莱</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="36" data-terminal="南ターミナル" data-stamp="1" data-benefit="0" data-name="551蓬莱">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/horai_south">551蓬莱</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="37">
             <th colspan="4" scope="colgroup">北ターミナル 2F ／ 保安検査後</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="37" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="&amp; COFFEE MAISON KAYSER">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/andcoffee-maisonkayser">&amp; COFFEE MAISON KAYSER</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上購入で飲料無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="37" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="どうとんぼり神座">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/kamukura">どうとんぼり神座</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ラーメン 100円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="37" data-terminal="北ターミナル" data-stamp="1" data-benefit="0" data-name="美々卯 空味">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/mimiu-soraaji">美々卯 空味</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="37" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="京出汁おいなり釣狐">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/tsurigitsune">京出汁おいなり釣狐</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="37" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="天然本まぐろ ありそ鮨し">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/arisozushi">天然本まぐろ ありそ鮨し</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="37" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="ラウンジ＆バー グランブルー">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/grand-bleu">ラウンジ＆バー グランブルー</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="37" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="大阪たこやき たこぼん">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/takobon">大阪たこやき たこぼん</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="38">
             <th colspan="4" scope="colgroup">南ターミナル 2F ／ 保安検査後</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="38" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="たこ家道頓堀くくる">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/kukuru">たこ家道頓堀くくる</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ソフトドリンク1杯サービス</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="38" data-terminal="南ターミナル" data-stamp="1" data-benefit="0" data-name="鶴橋 白雲台">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/hakuundai">鶴橋 白雲台</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="38" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="寿司 魚がし日本一">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/uogashi">寿司 魚がし日本一</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上の会計で10%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="38" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="堺 銀シャリ げこ亭">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/gekotei">堺 銀シャリ げこ亭</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">納豆1個無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="38" data-terminal="南ターミナル" data-stamp="1" data-benefit="0" data-name="淡麺 DAN-MEN">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/dan-men">淡麺 DAN-MEN</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="38" data-terminal="南ターミナル" data-stamp="1" data-benefit="0" data-name="道頓堀今井">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/imai">道頓堀今井</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="38" data-terminal="南ターミナル" data-stamp="1" data-benefit="0" data-name="スターバックス">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/dine/starbucks">スターバックス</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -1285,6 +1392,8 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+<section class="soraca-section" data-airport="itm" data-cat="shop">
 <h3 class="heading-subtitle" id="itm-shop">ショップ</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -1297,184 +1406,184 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="39">
             <th colspan="4" scope="colgroup">北ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="39" data-terminal="北ターミナル" data-stamp="1" data-benefit="0" data-name="HMV&amp;BOOKS SPOT">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/hmv">HMV&amp;BOOKS SPOT</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="39" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="諸國屋">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/shokokuya">諸國屋</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="39" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="リアット！">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/riat">リアット！</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">10％割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="40">
             <th colspan="4" scope="colgroup">中央ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="関西旅日記">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/kansai-tabinikki">関西旅日記</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="Pâtisserie Moncher by関西旅日記">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/patisserie-moncher">Pâtisserie Moncher by関西旅日記</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="黒船">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/quolofune">黒船</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="サックスバー">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/sacsbar">サックスバー</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="コクミンドラッグ">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/kokumin">コクミンドラッグ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="SORAMISE">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/soramise">SORAMISE</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="pon pon × Chris.P（ポンポン×クリスピー）">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/ponpon-chrisp">pon pon × Chris.P（ポンポン×クリスピー）</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="マルシヨウ">
             <td class="col-name" data-label="店舗名">マルシヨウ</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="LUXURY FLIGHT">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/luxury-flight">LUXURY FLIGHT</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="40" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="クイーンズウェイ / ギンザ ボディケア / キングスカット">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/queensway-light">クイーンズウェイ / ギンザ ボディケア / キングスカット</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">7千円以上コース 10%割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="41">
             <th colspan="4" scope="colgroup">中央ターミナル 4F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="41" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="よしもとエンタメショップ">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/yoshimoto">よしもとエンタメショップ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="42">
             <th colspan="4" scope="colgroup">北ターミナル 2F ／ 保安検査後</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="42" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="旅・SORA">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/tabi-sora">旅・SORA</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="42" data-terminal="北ターミナル" data-stamp="1" data-benefit="0" data-name="りくろーおじさんの店">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/rikuro">りくろーおじさんの店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="42" data-terminal="北ターミナル" data-stamp="1" data-benefit="0" data-name="喜八洲総本舗">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/kiyasusohonpo">喜八洲総本舗</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="42" data-terminal="北ターミナル" data-stamp="1" data-benefit="0" data-name="中川政七商店 分店 旅">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/nakagawa-masashichi-tabi">中川政七商店 分店 旅</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="42" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="JAL PLAZA">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/jalplaza">JAL PLAZA</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上購入で飲料無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="42" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="TABITUS+">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/tabitus-plus">TABITUS+</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上購入で飲料無料</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="42" data-terminal="北ターミナル" data-stamp="1" data-benefit="1" data-name="SORADELI">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/soradeli">SORADELI</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円以上購入で飲料無料</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="43">
             <th colspan="4" scope="colgroup">南ターミナル 2F ／ 保安検査後</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="43" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="いっぴんさん。">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/ippinsan">いっぴんさん。</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">一部商品 5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="43" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="伊丹空街">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/itami-sora-machi">伊丹空街</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="43" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="いっぴんさん。マルシェ">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/ippinsan-marche">いっぴんさん。マルシェ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="43" data-terminal="南ターミナル" data-stamp="1" data-benefit="0" data-name="豊岡鞄">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/toyooka-kaban">豊岡鞄</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="43" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="アンリ・シャルパンティエ">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/henri-charpentier">アンリ・シャルパンティエ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">1千円以上購入で5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="43" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="おたべ大阪国際空港店">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/otabe">おたべ大阪国際空港店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="43" data-terminal="南ターミナル" data-stamp="1" data-benefit="1" data-name="浪芳庵">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/namiyoshian">浪芳庵</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -1483,6 +1592,8 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+<section class="soraca-section" data-airport="itm" data-cat="service">
 <h3 class="heading-subtitle" id="itm-service">サービス</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -1495,58 +1606,58 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="44">
             <th colspan="4" scope="colgroup">中央ターミナル 4F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="44" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="ボーネルンドあそびのせかい玩具・親子のあそび場">
             <td class="col-name" data-label="店舗名"><a href="https://www.osaka-airport.co.jp/shop-and-dine/shop/bornelund">ボーネルンドあそびのせかい玩具・親子のあそび場</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">子ども利用料 200円割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="45">
             <th colspan="4" scope="colgroup">南ターミナル 1F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="45" data-terminal="南ターミナル" data-stamp="0" data-benefit="1" data-name="外貨両替専門店トラベレックス 大阪空港店">
             <td class="col-name" data-label="店舗名">外貨両替専門店トラベレックス 大阪空港店</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">外貨両替 優遇レート</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="46">
             <th colspan="4" scope="colgroup">保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="46" data-terminal="" data-stamp="0" data-benefit="1" data-name="ヒルトン・グランド・バケーションズ ※保安検査前">
             <td class="col-name" data-label="店舗名">ヒルトン・グランド・バケーションズ ※保安検査前</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円分お食事券プレゼント</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="47">
             <th colspan="4" scope="colgroup">保安検査後</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="47" data-terminal="" data-stamp="0" data-benefit="1" data-name="ヒルトン・グランド・バケーションズ ※保安検査後">
             <td class="col-name" data-label="店舗名">ヒルトン・グランド・バケーションズ ※保安検査後</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円分お食事券プレゼント</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="47" data-terminal="" data-stamp="0" data-benefit="1" data-name="ヒルトン・グランド・バケーションズ ※保安検査後">
             <td class="col-name" data-label="店舗名">ヒルトン・グランド・バケーションズ ※保安検査後</td>
             <td class="col-pay" data-label="お支払い">－</td>
             <td class="col-stamp" data-label="スタンプ対象"><span class="soraca-none">－</span></td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">2千円分お食事券プレゼント</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="48">
             <th colspan="4" scope="colgroup">中央ターミナル 3F ／ その他</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="48" data-terminal="中央ターミナル" data-stamp="1" data-benefit="1" data-name="大阪空港ホテル">
             <td class="col-name" data-label="店舗名">大阪空港ホテル</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">VOD付き素泊まりプラン</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="48" data-terminal="中央ターミナル" data-stamp="1" data-benefit="0" data-name="カードラウンジ（ラウンジオーサカ）">
             <td class="col-name" data-label="店舗名">カードラウンジ（ラウンジオーサカ）</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -1555,7 +1666,11 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+</div>
+<div class="soraca-airport" data-airport="ukb">
 <h2 class="heading-subtitle" id="ukb">神戸空港</h2>
+<section class="soraca-section" data-airport="ukb" data-cat="restaurant">
 <h3 class="heading-subtitle" id="ukb-restaurant">レストラン</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -1568,49 +1683,49 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="49">
             <th colspan="4" scope="colgroup">第1ターミナル 3F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="49" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="上島珈琲店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/ueshima_coffee">上島珈琲店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">5%割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="49" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="なか卯">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/nakau">なか卯</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="49" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="ロイヤルホスト">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/royalhost">ロイヤルホスト</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ワンドリンクサービス</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="49" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="ぎょうざの店 ひょうたん 神戸空港店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/ksm_hyotan">ぎょうざの店 ひょうたん 神戸空港店</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">定食・セット 100円割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="49" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="淡路屋のおもうつぼ">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/ksm_awajiya">淡路屋のおもうつぼ</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="49" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="神戸園 100時間カレー Labo Teria Piece">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/ksm_kobeen">神戸園 100時間カレー Labo Teria Piece</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-none">－</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="50">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査後（国内線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="50" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="タリーズコーヒー">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/tullys_coffee">タリーズコーヒー</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -1619,6 +1734,8 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+<section class="soraca-section" data-airport="ukb" data-cat="shop">
 <h3 class="heading-subtitle" id="ukb-shop">ショップ</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -1631,40 +1748,40 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="51">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査前</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="51" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="神戸旅日記">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/kobetabinikki">神戸旅日記</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="51" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="関西旅日記">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/kansaitabinikki">関西旅日記</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="51" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="コンディトライ神戸">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/konditor">コンディトライ神戸</a></td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">ラングドシャ3枚プレゼント</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="52">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査後（国内線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="52" data-terminal="第1ターミナル" data-stamp="1" data-benefit="1" data-name="神戸旅日記 国内ゲート店">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/kobetabinikki_dg">神戸旅日記 国内ゲート店</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
             <td class="col-benefit" data-label="Soraca優待特典"><span class="soraca-benefit">会員証の提示で3％割引</span></td>
         </tr>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="53">
             <th colspan="4" scope="colgroup">第2ターミナル 1F ／ 保安検査後（国際線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="53" data-terminal="第2ターミナル" data-stamp="1" data-benefit="1" data-name="SOUVENIR 神戸旅日記/SOUVENIR Kobe Tabi Nikki">
             <td class="col-name" data-label="店舗名"><a href="https://www.kairport.co.jp/shop-and-dine/shoplist/souvenir_kobetabinikki">SOUVENIR 神戸旅日記/SOUVENIR Kobe Tabi Nikki</a></td>
             <td class="col-pay" data-label="お支払い">現金・キャッシュレス</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -1673,6 +1790,8 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+<section class="soraca-section" data-airport="ukb" data-cat="service">
 <h3 class="heading-subtitle" id="ukb-service">サービス</h3>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
@@ -1685,10 +1804,10 @@ display:none;
         </tr>
     </thead>
     <tbody>
-        <tr class="floor-row">
+        <tr class="floor-row" data-group="54">
             <th colspan="4" scope="colgroup">第1ターミナル 2F ／ 保安検査後（国内線）</th>
         </tr>
-        <tr>
+        <tr class="shop-row" data-group="54" data-terminal="第1ターミナル" data-stamp="1" data-benefit="0" data-name="ラウンジ神戸">
             <td class="col-name" data-label="店舗名">ラウンジ神戸</td>
             <td class="col-pay" data-label="お支払い">キャッシュレスのみ</td>
             <td class="col-stamp" data-label="スタンプ対象">○</td>
@@ -1697,4 +1816,93 @@ display:none;
     </tbody>
 </table>
 </div>
+</section>
+</div>
+<p class="soraca-empty" hidden>条件に合う店舗が見つかりません。</p>
+<script>
+(function () {
+  function init() {
+    var root = document.querySelector('.soraca-list');
+    if (!root || root.dataset.filterReady) return;
+    root.dataset.filterReady = '1';
+    var AIRPORTS = [['', 'すべての空港'], ['kix', '関西国際空港'], ['itm', '大阪国際空港（伊丹空港）'], ['ukb', '神戸空港']];
+    var CATS = [['', 'すべて'], ['restaurant', 'レストラン'], ['shop', 'ショップ'], ['service', 'サービス']];
+    var state = { airport: '', cat: '', terminal: '', stamp: false, benefit: false, q: '' };
+    var rows = [].slice.call(root.querySelectorAll('.shop-row'));
+    rows.forEach(function (r) {
+      var s = r.closest('.soraca-section');
+      r._airport = s.dataset.airport; r._cat = s.dataset.cat;
+      r._text = (r.dataset.name || '').toLowerCase();
+    });
+
+    // フィルターの部品を作る
+    var box = document.createElement('div');
+    box.className = 'soraca-filter';
+    box.innerHTML =
+      '<div class="soraca-filter-tabs" role="tablist">' +
+      CATS.map(function (c) { return '<button type="button" role="tab" data-cat="' + c[0] + '">' + c[1] + '</button>'; }).join('') +
+      '</div>' +
+      '<div class="soraca-filter-row">' +
+      '<label class="soraca-filter-field"><span class="soraca-filter-label">空港</span><select data-f="airport">' +
+      AIRPORTS.map(function (a) { return '<option value="' + a[0] + '">' + a[1] + '</option>'; }).join('') + '</select></label>' +
+      '<label class="soraca-filter-field"><span class="soraca-filter-label">ターミナル</span><select data-f="terminal" disabled><option value="">すべて</option></select></label>' +
+      '<label class="soraca-filter-field soraca-filter-search"><span class="soraca-filter-label">店舗名</span><input type="search" data-f="q" placeholder="店舗名で探す"></label>' +
+      '</div>' +
+      '<div class="soraca-filter-row">' +
+      '<label class="soraca-filter-check"><input type="checkbox" data-f="benefit"> Soraca優待ありのみ</label>' +
+      '<label class="soraca-filter-check"><input type="checkbox" data-f="stamp"> スタンプラリー対象のみ</label>' +
+      '<span class="soraca-filter-count" aria-live="polite"></span>' +
+      '</div>';
+    var mount = root.querySelector('.soraca-filter-mount');
+    mount.appendChild(box);
+    var toc = root.querySelector('.soraca-toc');
+    if (toc) toc.hidden = true;  // フィルターがあるときは目次をしまう
+
+    var tabs = [].slice.call(box.querySelectorAll('[data-cat]'));
+    var selAirport = box.querySelector('[data-f="airport"]');
+    var selTerminal = box.querySelector('[data-f="terminal"]');
+
+    function fillTerminals() {
+      var seen = [];
+      rows.forEach(function (r) {
+        var t = r.dataset.terminal;
+        if (t && r._airport === state.airport && seen.indexOf(t) < 0) seen.push(t);
+      });
+      selTerminal.innerHTML = '<option value="">すべて</option>' + seen.map(function (t) { return '<option>' + t + '</option>'; }).join('');
+      selTerminal.disabled = !state.airport || !seen.length;
+      state.terminal = '';
+    }
+
+    function apply() {
+      var shown = 0, groups = {};
+      rows.forEach(function (r) {
+        var ok = (!state.airport || r._airport === state.airport) &&
+                 (!state.cat || r._cat === state.cat) &&
+                 (!state.terminal || r.dataset.terminal === state.terminal) &&
+                 (!state.stamp || r.dataset.stamp === '1') &&
+                 (!state.benefit || r.dataset.benefit === '1') &&
+                 (!state.q || r._text.indexOf(state.q) >= 0);
+        r.hidden = !ok;
+        if (ok) { shown++; groups[r.dataset.group] = 1; }
+      });
+      [].forEach.call(root.querySelectorAll('.floor-row'), function (f) { f.hidden = !groups[f.dataset.group]; });
+      [].forEach.call(root.querySelectorAll('.soraca-section'), function (s) { s.hidden = !s.querySelector('.shop-row:not([hidden])'); });
+      [].forEach.call(root.querySelectorAll('.soraca-airport'), function (a) { a.hidden = !a.querySelector('.soraca-section:not([hidden])'); });
+      root.querySelector('.soraca-empty').hidden = shown > 0;
+      box.querySelector('.soraca-filter-count').textContent = shown + '件';
+      tabs.forEach(function (t) { var on = t.dataset.cat === state.cat; t.classList.toggle('is-active', on); t.setAttribute('aria-selected', on); });
+    }
+
+    tabs.forEach(function (t) { t.addEventListener('click', function () { state.cat = t.dataset.cat; apply(); }); });
+    selAirport.addEventListener('change', function () { state.airport = selAirport.value; fillTerminals(); apply(); });
+    selTerminal.addEventListener('change', function () { state.terminal = selTerminal.value; apply(); });
+    box.querySelector('[data-f="stamp"]').addEventListener('change', function (e) { state.stamp = e.target.checked; apply(); });
+    box.querySelector('[data-f="benefit"]').addEventListener('change', function (e) { state.benefit = e.target.checked; apply(); });
+    box.querySelector('[data-f="q"]').addEventListener('input', function (e) { state.q = e.target.value.trim().toLowerCase(); apply(); });
+    apply();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+
 </div>
