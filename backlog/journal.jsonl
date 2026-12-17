@@ -1311,3 +1311,7 @@
 {"at": "2026-12-16T22:41:06+00:00", "event": "update", "id": "wl_f8bb7995", "changed": {"status": ["inbox", "blocked"]}, "note": "triage: depends on PR #8 publication; URL is human-only knowledge"}
 {"at": "2026-12-16T22:41:11+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "triaged 2 inbox: wl_e383aa8d ready, wl_f8bb7995 blocked on PR #8 URL"}
 {"at": "2026-12-17T00:20:28+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-17T00:20:35+00:00", "event": "update", "id": "wl_e383aa8d", "changed": {"status": ["ready", "in_progress"]}, "note": "executor run"}
+{"at": "2026-12-17T00:21:32+00:00", "event": "update", "id": "wl_e383aa8d", "changed": {"status": ["in_progress", "blocked"]}, "note": "domains verified; decision left to human"}
+{"at": "2026-12-17T00:21:32+00:00", "event": "outcome", "id": "wl_e383aa8d", "title": "PR #8（Soraca会員優待 店舗一覧）の空港リンクのドメインを確認する", "result": "blocked", "note": "3 domains verified official via web search (direct fetch 403 by network policy). Current PR #8 head 8873d60 removed all hrefs, so the check is moot for the current file; PR body is stale. Remaining: human decides whether link removal was intended and whether to mark ready.", "ref": "https://github.com/ysenda44-dot/testing/pull/8"}
+{"at": "2026-12-17T00:21:38+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": ""}
