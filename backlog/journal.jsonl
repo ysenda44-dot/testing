@@ -1310,3 +1310,4 @@
 {"at": "2026-12-16T22:41:06+00:00", "event": "update", "id": "wl_e383aa8d", "changed": {"status": ["inbox", "ready"]}, "note": "triage: propose, executor can verify the 3 airport domains in PR #8 without a human; ready/merge decision stays human"}
 {"at": "2026-12-16T22:41:06+00:00", "event": "update", "id": "wl_f8bb7995", "changed": {"status": ["inbox", "blocked"]}, "note": "triage: depends on PR #8 publication; URL is human-only knowledge"}
 {"at": "2026-12-16T22:41:11+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "triaged 2 inbox: wl_e383aa8d ready, wl_f8bb7995 blocked on PR #8 URL"}
+{"at": "2026-12-17T00:20:28+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
