@@ -19,14 +19,23 @@ font-weight:bold;
 text-align:center;
 line-height:1.3;
 }
-.tbl-soraca tbody tr:nth-child(odd){
+.tbl-soraca tbody th.col-floor{
 background-color:#e3f2f9;
+font-weight:bold;
+white-space:nowrap;
+vertical-align:top;
+}
+.tbl-soraca tbody tr.row-first td,.tbl-soraca tbody tr.row-first th{
+border-top:2px solid #0e2a3b;
+}
+.tbl-soraca tbody th.col-floor{
+border-top-color:transparent;
+}
+.tbl-soraca tbody tr.row-first th.col-floor{
+border-top:2px solid #0e2a3b;
 }
 .tbl-soraca .col-name{
 min-width:14em;
-}
-.tbl-soraca .col-floor{
-white-space:nowrap;
 }
 .tbl-soraca .col-flag{
 width:5.5em;
@@ -37,6 +46,7 @@ white-space:nowrap;
 min-width:12em;
 }
 </style>
+
 <p>
     &nbsp;
 </p>
@@ -50,7 +60,7 @@ min-width:12em;
     関西国際空港・大阪国際空港（伊丹空港）・神戸空港のSoraca対象店舗の一覧です。「Soraca優待」に○がある店舗では、Soracaの会員証をご提示いただくと優待特典を受けられます。
 </p>
 <p class="reminder">
-    ※フロア名の見かた：Landside＝保安検査前エリア（どなたでもご利用いただけます）／Airside DOM＝保安検査後の国内線エリア／Airside INT＝保安検査後の国際線エリア／Others＝その他
+    ※「保安検査前」のお店は、飛行機に搭乗されないお客さまもご利用いただけます。「保安検査後」のお店は、飛行機にご搭乗のお客さまのみご利用いただけます。
 </p>
 <p>
     &nbsp;
@@ -64,12 +74,18 @@ min-width:12em;
 <p>
     &nbsp;
 </p>
+<h3 class="heading-subtitle">
+    レストラン
+</h3>
+<p>
+    &nbsp;
+</p>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
     <thead>
         <tr>
+            <th class="col-floor" scope="col">フロア</th>
             <th class="col-name" scope="col">店舗名</th>
-            <th class="col-floor" scope="col">フロア名</th>
             <th class="col-flag" scope="col">Soraca<br>加盟店</th>
             <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
             <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
@@ -79,259 +95,9 @@ min-width:12em;
         </tr>
     </thead>
     <tbody>
-        <tr>
-            <td class="col-name">関西旅日記 第1ターミナル国内ゲート店</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">関西旅日記 第1ターミナル国内ロビー店</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">関西旅日記 第2ターミナル国内ロビー店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">関西旅日記 第2ターミナル国内ゲート店</td>
-            <td class="col-floor">Airside DOM 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX DUTY FREE 北ウイング中間店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX DUTY FREE 北ウイング先端店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX DUTY FREE 南ウイング中間店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX DUTY FREE 南ウイング先端店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">SOUVENIR 関西旅日記 北ウイング店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
-            <td class="col-name">SOUVENIR 関西旅日記 南ウイング店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX DUTY FREE Arrival Shop North</td>
-            <td class="col-floor">Airside INT 3Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX DUTY FREE Arrival Shop South</td>
-            <td class="col-floor">Airside INT 3Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">TASTE OF KANSAI 関西旅日記</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX DUTY FREE</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">店頭3％割引・WEB3%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">TASTE OF JAPAN 関西旅日記 第1ターミナル店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
-            <td class="col-name">TASTE OF JAPAN 関西旅日記 第2ターミナル店</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX CURRENCY EXCHANGE 第二ターミナルビル店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">割引レート適用</td>
-        </tr>
-        <tr>
-            <td class="col-name">ホテル日航関西空港</td>
-            <td class="col-floor">Others その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">特別宿泊料金</td>
-        </tr>
-        <tr>
-            <td class="col-name">和彩 「花ざと」</td>
-            <td class="col-floor">Others その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">飲食10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">鉄板焼 「銀杏」</td>
-            <td class="col-floor">Others その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">飲食10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">中華料理 桃李</td>
-            <td class="col-floor">Others その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">飲食10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">オールデイ ダイニング 「ザ・ブラッスリー 」</td>
-            <td class="col-floor">Others その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">飲食10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">KIX CURRENCY EXCHANGE 国際線出発エリア3階店</td>
-            <td class="col-floor">Airside INT 3Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">割引レート適用</td>
-        </tr>
-        <tr>
-            <td class="col-name">SOUTH LOUNGE</td>
-            <td class="col-floor">Airside INT 3Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
-            <td class="col-name">KIXエアポート カフェラウンジ NODOKA</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">各種料金 30%割引</td>
-        </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">1F<br>保安検査前</th>
             <td class="col-name">スターバックス コーヒー 1Fサウスゲート店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -340,8 +106,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ドトールコーヒーショップ関西国際空港1階ノースゲート店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -350,28 +116,28 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">サンマルクカフェ</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">COCO'S Airport Dining</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">ドリンク 50円割引</td>
+            <td class="col-benefit">飲食代 5%割引</td>
         </tr>
         <tr>
-            <td class="col-name">ぼてぢゅう1946</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">PRONTO LCCターミナル店</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">購入代金 10%割引</td>
+            <td class="col-benefit">食事代 10%割引</td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査前</th>
             <td class="col-name">カレーハウス サンマルコ</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -380,8 +146,8 @@ min-width:12em;
             <td class="col-benefit">カレー・オムライス 50円割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">どうとんぼり神座</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -390,18 +156,8 @@ min-width:12em;
             <td class="col-benefit">ラーメン 100円割引</td>
         </tr>
         <tr>
-            <td class="col-name">神座Premium 関西空港店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit">ラーメン 100円割引</td>
-        </tr>
-        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">まいどおおきに食堂 関空食堂</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -410,8 +166,8 @@ min-width:12em;
             <td class="col-benefit">1,500円以上で対象飲料無料</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">たこ焼割烹 たこ昌</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -420,8 +176,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">自家製麺 杵屋麦丸</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -430,8 +186,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">元気商店</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -440,8 +196,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">大阪天満 すし処西屋</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -450,8 +206,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">551HORAI</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -460,8 +216,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">とんかつ和幸 恵亭</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -470,8 +226,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">スターバックス コーヒー 関西国際空港2階店</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -480,8 +236,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">COLOSSEO</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -490,8 +246,8 @@ min-width:12em;
             <td class="col-benefit">飲食代 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">そば処 そじ坊</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -500,8 +256,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">すき家</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -510,8 +266,8 @@ min-width:12em;
             <td class="col-benefit">ドリンク(M)1杯無料</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ル・パン神戸北野</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -520,8 +276,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">日本橋 天丼 金子半之助</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -530,18 +286,8 @@ min-width:12em;
             <td class="col-benefit">対象の天丼ご注文で味噌汁無料</td>
         </tr>
         <tr>
-            <td class="col-name">COCO'S Airport Dining</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">飲食代 5%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">あずさ珈琲</td>
-            <td class="col-floor">Airside DOM 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">PRONTO エアロプラザ店</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -550,18 +296,18 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">かごの屋</td>
-            <td class="col-floor">Airside DOM 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ZETTERIA</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">お食事代 50円引き</td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">3F<br>保安検査前</th>
             <td class="col-name">なか卯</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -570,18 +316,8 @@ min-width:12em;
             <td class="col-benefit">指定ドリンク1杯無料</td>
         </tr>
         <tr>
-            <td class="col-name">PRONTO エアロプラザ店</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">劉家 西安刀削麵</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -590,8 +326,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">オリーブの丘</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -599,49 +335,49 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">パスタ大盛無料</td>
         </tr>
-        <tr>
-            <td class="col-name">ZETTERIA</td>
-            <td class="col-floor">Landside 2Ｆ</td>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">保安検査前</th>
+            <td class="col-name">和彩 「花ざと」</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">お食事代 50円引き</td>
+            <td class="col-benefit">飲食10%割引</td>
         </tr>
         <tr>
-            <td class="col-name">ココカラファイン関空店</td>
-            <td class="col-floor">Landside 2Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">鉄板焼 「銀杏」</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">会計 10%割引</td>
+            <td class="col-benefit">飲食10%割引</td>
         </tr>
         <tr>
-            <td class="col-name">JALエービーシー</td>
-            <td class="col-floor">Landside 4Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">中華料理 桃李</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">一般宅配料金100円割引</td>
+            <td class="col-benefit">飲食10%割引</td>
         </tr>
         <tr>
-            <td class="col-name">ＪＡＬエービーシー（ラッピング）4階</td>
-            <td class="col-floor">Landside 4Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">オールデイ ダイニング 「ザ・ブラッスリー 」</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">一般宅配料金100円割引</td>
+            <td class="col-benefit">飲食10%割引</td>
         </tr>
-        <tr>
-            <td class="col-name">LIMON WELCOME DESK</td>
-            <td class="col-floor">Landside 1Ｆ</td>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">1F<br>保安検査後（国内線）</th>
+            <td class="col-name">あずさ珈琲</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -650,118 +386,98 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">トラベレックス関西空港駅店</td>
-            <td class="col-floor">Others 2Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">かごの屋</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">外貨両替 優遇レート</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">トラベレックス国際線到着ロビー中央店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ラーメンBOX</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">外貨両替 優遇レート</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">10％割引</td>
         </tr>
         <tr>
-            <td class="col-name">トラベレックス国際線到着ロビー南店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ごっつええ本舗</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
-            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">10％割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査後（国内線）</th>
+            <td class="col-name">サンマルクカフェ</td>
+            <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">外貨両替 優遇レート</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">ドリンク 50円割引</td>
         </tr>
         <tr>
-            <td class="col-name">トラベレックス国際線出発ロビー南店</td>
-            <td class="col-floor">Landside 4Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ぼてぢゅう1946</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">外貨両替 優遇レート</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">購入代金 10%割引</td>
         </tr>
         <tr>
-            <td class="col-name">グローバルWiFi 出発口カウンター</td>
-            <td class="col-floor">Landside 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">Japan Traveling Restaurant® by BOTEJYU®</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
-            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">購入代金 10%割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">1F<br>保安検査後（国際線）</th>
+            <td class="col-name">nana's green tea</td>
+            <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">レンタル料金1日100円割引等</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">トヨタレンタカー</td>
-            <td class="col-floor">Landside 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">日本のごちそう</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
             <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査後（国際線）</th>
+            <td class="col-name">神座Premium 関西空港店</td>
+            <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">料金 10%割引</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit">ラーメン 100円割引</td>
         </tr>
         <tr>
-            <td class="col-name">ニッポンレンタカー</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">料金 10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">日産レンタカー</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">料金 10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">オリックスレンタカー</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">料金 10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">タイムズカー</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">料金10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">ファーストキャビン関西空港</td>
-            <td class="col-floor">Landside 3Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">当日宿泊価格 300円割引</td>
-        </tr>
-        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">KIEFEL</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -770,8 +486,8 @@ min-width:12em;
             <td class="col-benefit">コーヒー 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">結び屋 火の音水の音</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -780,8 +496,8 @@ min-width:12em;
             <td class="col-benefit">1,500円以上で対象飲料無料</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ESPRESSO＆BAKERY</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -790,8 +506,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 10%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">È PRONTO</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -800,8 +516,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 10%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">日本の食堂</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -810,8 +526,8 @@ min-width:12em;
             <td class="col-benefit">1,500円以上で対象飲料無料</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">☆Soup</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -820,8 +536,8 @@ min-width:12em;
             <td class="col-benefit">全商品 15%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">SEGAFREDO CAFFE</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -830,8 +546,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">築地孫右衛門 関西国際空港店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -840,8 +556,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">MENSHO</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -850,8 +566,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">KIX BEER</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -860,8 +576,8 @@ min-width:12em;
             <td class="col-benefit">クラフトビール 15%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">PRONTO ターミナル1店</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -870,8 +586,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 10%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">OnigiriBurger</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -880,8 +596,8 @@ min-width:12em;
             <td class="col-benefit">1会計1ソフトドリンク無料</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">Cafe &amp; Bar 和 SAKURA</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -890,8 +606,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">カフェ ディオール BY アンヌ＝ソフィー・ピック</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -900,8 +616,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">Crystal Jade 翡翠拉麺小籠包</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -910,8 +626,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">フレッシュ</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -920,8 +636,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">タリーズコーヒー</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -930,8 +646,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">釜めしとお抹茶 紬</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -940,8 +656,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 10%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">KOBIST</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -950,8 +666,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">鳥匠</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -960,8 +676,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">佐海屋</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -970,8 +686,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">海老一</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -980,8 +696,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">バーガーキング</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -989,89 +705,66 @@ min-width:12em;
             <td class="col-flag"></td>
             <td class="col-benefit"></td>
         </tr>
+    </tbody>
+</table>
+</div>
+<p>
+    &nbsp;
+</p>
+<h3 class="heading-subtitle">
+    ショップ
+</h3>
+<p>
+    &nbsp;
+</p>
+<div class="tbl-soraca-wrap">
+<table class="table tbl-data-01 tbl-soraca">
+    <thead>
         <tr>
-            <td class="col-name">nana's green tea</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
+            <th class="col-floor" scope="col">フロア</th>
+            <th class="col-name" scope="col">店舗名</th>
+            <th class="col-flag" scope="col">Soraca<br>加盟店</th>
+            <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
+            <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
+            <th class="col-flag" scope="col">スタンプ<br>対象</th>
+            <th class="col-flag" scope="col">Soraca<br>優待</th>
+            <th class="col-benefit" scope="col">優待特典</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第1ターミナル 1F<br>保安検査前</th>
+            <td class="col-name">スカイショップタウン</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">5%割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第1ターミナル 2F<br>保安検査前</th>
+            <td class="col-name">関西旅日記 第1ターミナル国内ロビー店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
             <td class="col-flag"></td>
-            <td class="col-benefit"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
         </tr>
         <tr>
-            <td class="col-name">日本のごちそう</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ココカラファイン関空店</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会計 10%割引</td>
         </tr>
-        <tr>
-            <td class="col-name">AAS HOBBY SHOP</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">購入代金 5%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">Anime hunt</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">一部商品 5%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">Japan Tech</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">一部商品 5%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">MIKIHOUSE</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">一部商品 5%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">カナディアンモーニング アンド トコー</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">トラベル用品 5%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">いっぴんさん。</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">一部商品 5%割引</td>
-        </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第1ターミナル 4F<br>保安検査前</th>
             <td class="col-name">gowell select</td>
-            <td class="col-floor">Landside 4Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1079,19 +772,129 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">トラベル用品 5%割引</td>
         </tr>
-        <tr>
-            <td class="col-name">UNIQLO</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第2ターミナル 1F<br>保安検査前</th>
+            <td class="col-name">関西旅日記 第2ターミナル国内ロビー店</td>
+            <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ココカラファイン（関西旅日記内）ショップ</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">購入代金 5%割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第1ターミナル 2F<br>保安検査後（国内線）</th>
+            <td class="col-name">関西旅日記 第1ターミナル国内ゲート店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第2ターミナル 1F<br>保安検査後（国内線）</th>
+            <td class="col-name">関西旅日記 第2ターミナル国内ゲート店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第1ターミナル 2F<br>保安検査後（国際線）</th>
+            <td class="col-name">KIX DUTY FREE 北ウイング中間店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">KIX DUTY FREE 北ウイング先端店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">KIX DUTY FREE 南ウイング先端店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">SOUVENIR 関西旅日記 北ウイング店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">べっぴんさん。</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">SOUVENIR 関西旅日記 南ウイング店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">TASTE OF KANSAI 関西旅日記</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">KIX DUTY FREE</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">店頭3％割引・WEB3%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">TASTE OF JAPAN 関西旅日記 第1ターミナル店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">AAS HOBBY SHOP</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1100,8 +903,78 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">Anime hunt</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一部商品 5%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">Japan Tech</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一部商品 5%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">MIKIHOUSE</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一部商品 5%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">カナディアンモーニング アンド トコー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">トラベル用品 5%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">いっぴんさん。</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一部商品 5%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">UNIQLO</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">べっぴんさん。</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">購入代金 5%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">マツモトキヨシ</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1110,8 +983,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">福寿園</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1120,8 +993,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ユニバーサル・スタジオ・ストア</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1130,8 +1003,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">サクラボヤージュ アンド トコー</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1140,8 +1013,8 @@ min-width:12em;
             <td class="col-benefit">旅行用品 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">カワイイ バズ</td>
-            <td class="col-floor">Airside INT 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1149,9 +1022,39 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第1ターミナル 3F<br>保安検査後（国際線）</th>
+            <td class="col-name">KIX DUTY FREE Arrival Shop North</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">KIX DUTY FREE Arrival Shop South</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第2ターミナル 1F<br>保安検査後（国際線）</th>
+            <td class="col-name">TASTE OF JAPAN 関西旅日記 第2ターミナル店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ココカラファイン関空第2ターミナル出国店</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1160,8 +1063,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">Daily SKY</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1170,8 +1073,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">いっぴんさん。マルシェ</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1180,8 +1083,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">TRK Duty Free Shop</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1189,9 +1092,86 @@ min-width:12em;
             <td class="col-flag"></td>
             <td class="col-benefit"></td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">第2ターミナル 2F<br>保安検査後（国際線）</th>
             <td class="col-name">TRK ARRIVAL Duty Free Shop</td>
-            <td class="col-floor">Airside INT 1Ｆ</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査後（国際線）</th>
+            <td class="col-name">KIX DUTY FREE 南ウイング中間店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<p>
+    &nbsp;
+</p>
+<h3 class="heading-subtitle">
+    サービス
+</h3>
+<p>
+    &nbsp;
+</p>
+<div class="tbl-soraca-wrap">
+<table class="table tbl-data-01 tbl-soraca">
+    <thead>
+        <tr>
+            <th class="col-floor" scope="col">フロア</th>
+            <th class="col-name" scope="col">店舗名</th>
+            <th class="col-flag" scope="col">Soraca<br>加盟店</th>
+            <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
+            <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
+            <th class="col-flag" scope="col">スタンプ<br>対象</th>
+            <th class="col-flag" scope="col">Soraca<br>優待</th>
+            <th class="col-benefit" scope="col">優待特典</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">エアロプラザ 1F<br>保安検査前</th>
+            <td class="col-name">ホテル日航関西空港</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">特別宿泊料金</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">エアロプラザ 3F<br>保安検査前</th>
+            <td class="col-name">ファーストキャビン関西空港</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">当日宿泊価格 300円割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">1F<br>保安検査前</th>
+            <td class="col-name">KIX CURRENCY EXCHANGE 第二ターミナルビル店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">割引レート適用</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">LIMON WELCOME DESK</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1200,18 +1180,88 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">ココカラファイン（関西旅日記内）ショップ</td>
-            <td class="col-floor">Landside 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">トラベレックス国際線到着ロビー中央店</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
             <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">購入代金 5%割引</td>
+            <td class="col-benefit">外貨両替 優遇レート</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">トラベレックス国際線到着ロビー南店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">外貨両替 優遇レート</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">グローバルWiFi 出発口カウンター</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">レンタル料金1日100円割引等</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">トヨタレンタカー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">料金 10%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ニッポンレンタカー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">料金 10%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">日産レンタカー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">料金 10%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">オリックスレンタカー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">料金 10%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">タイムズカー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">料金10%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">KIX CURRENCY EXCHANGE 国際線到着エリア1階北店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag"></td>
@@ -1220,8 +1270,88 @@ min-width:12em;
             <td class="col-benefit">割引レート適用</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ＪＡＬエービーシー (宅配) 1階</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一般宅配料金100円割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ＪＡＬエービーシー (一時預かり) 1階</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一般宅配料金100円割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ＪＡＬエービーシー(ラッピング)1階</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一般宅配料金100円割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査前</th>
+            <td class="col-name">KIXエアポート カフェラウンジ NODOKA</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">各種料金 30%割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">トラベレックス関西空港駅店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">外貨両替 優遇レート</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">4F<br>保安検査前</th>
+            <td class="col-name">JALエービーシー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一般宅配料金100円割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ＪＡＬエービーシー（ラッピング）4階</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">一般宅配料金100円割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">トラベレックス国際線出発ロビー南店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">外貨両替 優遇レート</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">KIX CURRENCY EXCHANGE 国際線出発エリア4階北店</td>
-            <td class="col-floor">Landside 4Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag"></td>
@@ -1230,8 +1360,8 @@ min-width:12em;
             <td class="col-benefit">割引レート適用</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">海外旅行保険カウンター（損保ジャパン・三井住友海上・東京海上日動）</td>
-            <td class="col-floor">Landside 4Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag"></td>
@@ -1239,89 +1369,29 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">2千円以上契約で粗品進呈</td>
         </tr>
-        <tr>
-            <td class="col-name">スカイショップタウン</td>
-            <td class="col-floor">Others 5Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">5%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">Japan Traveling Restaurant® by BOTEJYU®</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">購入代金 10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">PRONTO LCCターミナル店</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">食事代 10%割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">ＪＡＬエービーシー (宅配) 1階</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">一般宅配料金100円割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">ＪＡＬエービーシー (一時預かり) 1階</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">一般宅配料金100円割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">ＪＡＬエービーシー(ラッピング)1階</td>
-            <td class="col-floor">Landside 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">一般宅配料金100円割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">ラーメンBOX</td>
-            <td class="col-floor">Airside DOM 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">10％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">ごっつええ本舗</td>
-            <td class="col-floor">Airside DOM 1Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">10％割引</td>
-        </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">保安検査前</th>
             <td class="col-name">佐川急便 エアロプラザ2階</td>
-            <td class="col-floor">Others その他</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">3F<br>保安検査後（国際線）</th>
+            <td class="col-name">KIX CURRENCY EXCHANGE 国際線出発エリア3階店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">割引レート適用</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">SOUTH LOUNGE</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1344,12 +1414,18 @@ min-width:12em;
 <p>
     &nbsp;
 </p>
+<h3 class="heading-subtitle">
+    レストラン
+</h3>
+<p>
+    &nbsp;
+</p>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
     <thead>
         <tr>
+            <th class="col-floor" scope="col">フロア</th>
             <th class="col-name" scope="col">店舗名</th>
-            <th class="col-floor" scope="col">フロア名</th>
             <th class="col-flag" scope="col">Soraca<br>加盟店</th>
             <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
             <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
@@ -1359,49 +1435,19 @@ min-width:12em;
         </tr>
     </thead>
     <tbody>
-        <tr>
-            <td class="col-name">関西旅日記</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">北ターミナル 2F<br>保安検査前</th>
+            <td class="col-name">上島珈琲店</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">5%割引</td>
         </tr>
-        <tr>
-            <td class="col-name">Pâtisserie Moncher by関西旅日記</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">大阪空港ホテル</td>
-            <td class="col-floor">Others その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">VOD付き素泊まりプラン</td>
-        </tr>
-        <tr>
-            <td class="col-name">カードラウンジ（ラウンジオーサカ）</td>
-            <td class="col-floor">Others その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">中央ターミナル 1F<br>保安検査前</th>
             <td class="col-name">Massa</td>
-            <td class="col-floor">Landside 1Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1410,8 +1456,18 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">吉野家</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">中央ターミナル 2F<br>保安検査前</th>
             <td class="col-name">さち福やCAFÉ</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1420,8 +1476,8 @@ min-width:12em;
             <td class="col-benefit">ソフトドリンク1杯サービス</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">美々卯</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1430,8 +1486,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">丸福珈琲店</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1440,18 +1496,8 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
-            <td class="col-name">551蓬莱</td>
-            <td class="col-floor">Landside</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">がんこ</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1460,8 +1506,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ル・パン神戸北野</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1470,8 +1516,8 @@ min-width:12em;
             <td class="col-benefit">購入代金 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">STEAK &amp; BURGER Cafe NICK STOCK</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1479,9 +1525,9 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">5%割引</td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">中央ターミナル 3F<br>保安検査前</th>
             <td class="col-name">四川担々麺と大阪エアポートビール Lei can ting</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1490,8 +1536,8 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">大阪お好み焼『清十郎』</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1500,8 +1546,8 @@ min-width:12em;
             <td class="col-benefit">10％割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">名代とんかつ かつくら 京都三条</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1510,8 +1556,8 @@ min-width:12em;
             <td class="col-benefit">10％割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">まぐろ屋 ゑびす</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1520,8 +1566,8 @@ min-width:12em;
             <td class="col-benefit">10％割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">大阪エアポートワイナリー</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1529,9 +1575,39 @@ min-width:12em;
             <td class="col-flag"></td>
             <td class="col-benefit"></td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">中央ターミナル 4F<br>保安検査前</th>
+            <td class="col-name">NORTHSHORE CAFE&amp;DINING</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">5%割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">南ターミナル 3F<br>保安検査前</th>
+            <td class="col-name">551蓬莱</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">南ターミナル<br>保安検査前</th>
+            <td class="col-name">551蓬莱</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">3F<br>保安検査前</th>
             <td class="col-name">DEAN＆DELUCA CAFE</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1539,9 +1615,9 @@ min-width:12em;
             <td class="col-flag"></td>
             <td class="col-benefit"></td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">北ターミナル 2F<br>保安検査後</th>
             <td class="col-name">&amp; COFFEE MAISON KAYSER</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1550,8 +1626,8 @@ min-width:12em;
             <td class="col-benefit">2千円以上購入で飲料無料</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">どうとんぼり神座</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1560,8 +1636,8 @@ min-width:12em;
             <td class="col-benefit">ラーメン 100円割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">美々卯 空味</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1570,8 +1646,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">京出汁おいなり釣狐</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1580,8 +1656,8 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">天然本まぐろ ありそ鮨し</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1590,8 +1666,8 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ラウンジ＆バー グランブルー</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1600,8 +1676,8 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
-            <td class="col-name">上島珈琲店</td>
-            <td class="col-floor">Landside 2Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">大阪たこやき たこぼん</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1609,9 +1685,9 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">5%割引</td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">南ターミナル 2F<br>保安検査後</th>
             <td class="col-name">たこ家道頓堀くくる</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1620,8 +1696,8 @@ min-width:12em;
             <td class="col-benefit">ソフトドリンク1杯サービス</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">鶴橋 白雲台</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1630,8 +1706,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">寿司 魚がし日本一</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1640,8 +1716,8 @@ min-width:12em;
             <td class="col-benefit">2千円以上の会計で10%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">堺 銀シャリ げこ亭</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1650,18 +1726,8 @@ min-width:12em;
             <td class="col-benefit">納豆1個無料</td>
         </tr>
         <tr>
-            <td class="col-name">551蓬莱</td>
-            <td class="col-floor">Landside 3Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
-        </tr>
-        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">淡麺 DAN-MEN</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1670,8 +1736,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">道頓堀今井</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1680,8 +1746,45 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">スターバックス</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<p>
+    &nbsp;
+</p>
+<h3 class="heading-subtitle">
+    ショップ
+</h3>
+<p>
+    &nbsp;
+</p>
+<div class="tbl-soraca-wrap">
+<table class="table tbl-data-01 tbl-soraca">
+    <thead>
+        <tr>
+            <th class="col-floor" scope="col">フロア</th>
+            <th class="col-name" scope="col">店舗名</th>
+            <th class="col-flag" scope="col">Soraca<br>加盟店</th>
+            <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
+            <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
+            <th class="col-flag" scope="col">スタンプ<br>対象</th>
+            <th class="col-flag" scope="col">Soraca<br>優待</th>
+            <th class="col-benefit" scope="col">優待特典</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">北ターミナル 2F<br>保安検査前</th>
+            <td class="col-name">HMV&amp;BOOKS SPOT</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1690,18 +1793,48 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
-            <td class="col-name">NORTHSHORE CAFE&amp;DINING</td>
-            <td class="col-floor">Landside 4Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">諸國屋</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">5%割引</td>
+            <td class="col-benefit">2千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">リアット！</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">10％割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">中央ターミナル 2F<br>保安検査前</th>
+            <td class="col-name">関西旅日記</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">Pâtisserie Moncher by関西旅日記</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">黒船</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1710,8 +1843,8 @@ min-width:12em;
             <td class="col-benefit">1千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">サックスバー</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1720,8 +1853,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">コクミンドラッグ</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1730,8 +1863,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">SORAMISE</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1740,8 +1873,8 @@ min-width:12em;
             <td class="col-benefit">5千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">pon pon × Chris.P（ポンポン×クリスピー）</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1750,8 +1883,8 @@ min-width:12em;
             <td class="col-benefit">2千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">マルシヨウ</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1760,8 +1893,18 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">LUXURY FLIGHT</td>
-            <td class="col-floor">Landside 2Ｆ</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">中央ターミナル 4F<br>保安検査前</th>
+            <td class="col-name">よしもとエンタメショップ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1770,8 +1913,18 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">ボーネルンドあそびのせかい玩具・親子のあそび場</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">子ども利用料 200円割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">北ターミナル 2F<br>保安検査後</th>
             <td class="col-name">旅・SORA</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1780,8 +1933,8 @@ min-width:12em;
             <td class="col-benefit">1千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">りくろーおじさんの店</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1790,8 +1943,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">喜八洲総本舗</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1800,8 +1953,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">中川政七商店 分店 旅</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1810,8 +1963,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">JAL PLAZA</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1820,8 +1973,8 @@ min-width:12em;
             <td class="col-benefit">2千円以上購入で飲料無料</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">TABITUS+</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1830,28 +1983,18 @@ min-width:12em;
             <td class="col-benefit">2千円以上購入で飲料無料</td>
         </tr>
         <tr>
-            <td class="col-name">HMV&amp;BOOKS SPOT</td>
-            <td class="col-floor">Landside 2Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">SORADELI</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">2千円以上購入で飲料無料</td>
         </tr>
-        <tr>
-            <td class="col-name">諸國屋</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">2千円以上購入で5%割引</td>
-        </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">南ターミナル 2F<br>保安検査後</th>
             <td class="col-name">いっぴんさん。</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1860,8 +2003,8 @@ min-width:12em;
             <td class="col-benefit">一部商品 5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">伊丹空街</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1870,8 +2013,8 @@ min-width:12em;
             <td class="col-benefit">1千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">いっぴんさん。マルシェ</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1880,8 +2023,8 @@ min-width:12em;
             <td class="col-benefit">1千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">豊岡鞄</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1890,8 +2033,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">アンリ・シャルパンティエ</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1900,8 +2043,8 @@ min-width:12em;
             <td class="col-benefit">1千円以上購入で5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">おたべ大阪国際空港店</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1910,8 +2053,8 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">浪芳庵</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -1919,29 +2062,36 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">1千円以上購入で5%割引</td>
         </tr>
+    </tbody>
+</table>
+</div>
+<p>
+    &nbsp;
+</p>
+<h3 class="heading-subtitle">
+    サービス
+</h3>
+<p>
+    &nbsp;
+</p>
+<div class="tbl-soraca-wrap">
+<table class="table tbl-data-01 tbl-soraca">
+    <thead>
         <tr>
-            <td class="col-name">よしもとエンタメショップ</td>
-            <td class="col-floor">Landside 4Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
+            <th class="col-floor" scope="col">フロア</th>
+            <th class="col-name" scope="col">店舗名</th>
+            <th class="col-flag" scope="col">Soraca<br>加盟店</th>
+            <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
+            <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
+            <th class="col-flag" scope="col">スタンプ<br>対象</th>
+            <th class="col-flag" scope="col">Soraca<br>優待</th>
+            <th class="col-benefit" scope="col">優待特典</th>
         </tr>
-        <tr>
-            <td class="col-name">クイーンズウェイ / ギンザ ボディケア / キングスカット</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">7千円以上コース 10%割引</td>
-        </tr>
-        <tr>
+    </thead>
+    <tbody>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">南ターミナル<br>保安検査前</th>
             <td class="col-name">外貨両替専門店トラベレックス 大阪空港店</td>
-            <td class="col-floor">Others その他</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag"></td>
@@ -1949,19 +2099,19 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">外貨両替 優遇レート</td>
         </tr>
-        <tr>
-            <td class="col-name">ボーネルンドあそびのせかい玩具・親子のあそび場</td>
-            <td class="col-floor">Landside 4Ｆ</td>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査前</th>
+            <td class="col-name">クイーンズウェイ / ギンザ ボディケア / キングスカット</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">子ども利用料 200円割引</td>
+            <td class="col-benefit">7千円以上コース 10%割引</td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">保安検査前</th>
             <td class="col-name">ヒルトン・グランド・バケーションズ ※保安検査前</td>
-            <td class="col-floor">Others その他</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag"></td>
@@ -1969,9 +2119,9 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">2千円分お食事券プレゼント</td>
         </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">保安検査後</th>
             <td class="col-name">ヒルトン・グランド・バケーションズ ※保安検査後</td>
-            <td class="col-floor">Others その他</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag"></td>
@@ -1980,8 +2130,8 @@ min-width:12em;
             <td class="col-benefit">2千円分お食事券プレゼント</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ヒルトン・グランド・バケーションズ ※保安検査後</td>
-            <td class="col-floor">Others その他</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag"></td>
@@ -1989,45 +2139,25 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">2千円分お食事券プレゼント</td>
         </tr>
-        <tr>
-            <td class="col-name">大阪たこやき たこぼん</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">中央ターミナル<br>その他</th>
+            <td class="col-name">大阪空港ホテル</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-benefit">5%割引</td>
+            <td class="col-benefit">VOD付き素泊まりプラン</td>
         </tr>
         <tr>
-            <td class="col-name">SORADELI</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">2千円以上購入で飲料無料</td>
-        </tr>
-        <tr>
-            <td class="col-name">吉野家</td>
-            <td class="col-floor">Landside 1Ｆ</td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">カードラウンジ（ラウンジオーサカ）</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-benefit"></td>
-        </tr>
-        <tr>
-            <td class="col-name">リアット！</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">10％割引</td>
         </tr>
     </tbody>
 </table>
@@ -2044,12 +2174,18 @@ min-width:12em;
 <p>
     &nbsp;
 </p>
+<h3 class="heading-subtitle">
+    レストラン
+</h3>
+<p>
+    &nbsp;
+</p>
 <div class="tbl-soraca-wrap">
 <table class="table tbl-data-01 tbl-soraca">
     <thead>
         <tr>
+            <th class="col-floor" scope="col">フロア</th>
             <th class="col-name" scope="col">店舗名</th>
-            <th class="col-floor" scope="col">フロア名</th>
             <th class="col-flag" scope="col">Soraca<br>加盟店</th>
             <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
             <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
@@ -2059,49 +2195,9 @@ min-width:12em;
         </tr>
     </thead>
     <tbody>
-        <tr>
-            <td class="col-name">神戸旅日記</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">関西旅日記</td>
-            <td class="col-floor">Landside 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">神戸旅日記 国内ゲート店</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">会員証の提示で3％割引</td>
-        </tr>
-        <tr>
-            <td class="col-name">SOUVENIR 神戸旅日記/SOUVENIR Kobe Tabi Nikki</td>
-            <td class="col-floor">その他</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
-            <td class="col-benefit">雑貨のみ3%割引</td>
-        </tr>
-        <tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">3F<br>保安検査前</th>
             <td class="col-name">上島珈琲店</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -2110,8 +2206,8 @@ min-width:12em;
             <td class="col-benefit">5%割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">なか卯</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -2120,8 +2216,8 @@ min-width:12em;
             <td class="col-benefit"></td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">ロイヤルホスト</td>
-            <td class="col-floor">Landside 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -2130,8 +2226,28 @@ min-width:12em;
             <td class="col-benefit">ワンドリンクサービス</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">神戸園 100時間カレー Labo Teria Piece</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査後（国内線）</th>
+            <td class="col-name">タリーズコーヒー</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-benefit"></td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">3F<br>保安検査後（国内線）</th>
             <td class="col-name">ぎょうざの店 ひょうたん 神戸空港店</td>
-            <td class="col-floor">Airside DOM 3Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -2139,29 +2255,56 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">定食・セット 100円割引</td>
         </tr>
+    </tbody>
+</table>
+</div>
+<p>
+    &nbsp;
+</p>
+<h3 class="heading-subtitle">
+    ショップ
+</h3>
+<p>
+    &nbsp;
+</p>
+<div class="tbl-soraca-wrap">
+<table class="table tbl-data-01 tbl-soraca">
+    <thead>
         <tr>
-            <td class="col-name">淡路屋のおもうつぼ</td>
-            <td class="col-floor">Landside 3Ｆ</td>
+            <th class="col-floor" scope="col">フロア</th>
+            <th class="col-name" scope="col">店舗名</th>
+            <th class="col-flag" scope="col">Soraca<br>加盟店</th>
+            <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
+            <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
+            <th class="col-flag" scope="col">スタンプ<br>対象</th>
+            <th class="col-flag" scope="col">Soraca<br>優待</th>
+            <th class="col-benefit" scope="col">優待特典</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査前</th>
+            <td class="col-name">神戸旅日記</td>
+            <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-flag"></td>
-            <td class="col-benefit"></td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
         </tr>
         <tr>
-            <td class="col-name">タリーズコーヒー</td>
-            <td class="col-floor">Airside DOM 2Ｆ</td>
-            <td class="col-flag">○</td>
-            <td class="col-flag"></td>
+            <th class="col-floor" scope="row">&nbsp;</th>
+            <td class="col-name">関西旅日記</td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
-            <td class="col-benefit"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
         </tr>
         <tr>
+            <th class="col-floor" scope="row">&nbsp;</th>
             <td class="col-name">コンディトライ神戸</td>
-            <td class="col-floor">Landside 2Ｆ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
@@ -2169,24 +2312,71 @@ min-width:12em;
             <td class="col-flag">○</td>
             <td class="col-benefit">ラングドシャ3枚プレゼント</td>
         </tr>
-        <tr>
-            <td class="col-name">ラウンジ神戸</td>
-            <td class="col-floor">その他</td>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">3F<br>保安検査前</th>
+            <td class="col-name">淡路屋のおもうつぼ</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
             <td class="col-benefit"></td>
         </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">2F<br>保安検査後（国内線）</th>
+            <td class="col-name">神戸旅日記 国内ゲート店</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">会員証の提示で3％割引</td>
+        </tr>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">保安検査後（国際線）</th>
+            <td class="col-name">SOUVENIR 神戸旅日記/SOUVENIR Kobe Tabi Nikki</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
+            <td class="col-flag">○</td>
+            <td class="col-benefit">雑貨のみ3%割引</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<p>
+    &nbsp;
+</p>
+<h3 class="heading-subtitle">
+    サービス
+</h3>
+<p>
+    &nbsp;
+</p>
+<div class="tbl-soraca-wrap">
+<table class="table tbl-data-01 tbl-soraca">
+    <thead>
         <tr>
-            <td class="col-name">神戸園 100時間カレー Labo Teria Piece</td>
-            <td class="col-floor">Landside 3Ｆ</td>
+            <th class="col-floor" scope="col">フロア</th>
+            <th class="col-name" scope="col">店舗名</th>
+            <th class="col-flag" scope="col">Soraca<br>加盟店</th>
+            <th class="col-flag" scope="col">現金<br>キャッシュレス</th>
+            <th class="col-flag" scope="col">キャッシュレス<br>のみ</th>
+            <th class="col-flag" scope="col">スタンプ<br>対象</th>
+            <th class="col-flag" scope="col">Soraca<br>優待</th>
+            <th class="col-benefit" scope="col">優待特典</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="row-first">
+            <th class="col-floor" scope="row">保安検査後（国内線）</th>
+            <td class="col-name">ラウンジ神戸</td>
             <td class="col-flag">○</td>
             <td class="col-flag"></td>
             <td class="col-flag">○</td>
             <td class="col-flag">○</td>
-            <td class="col-flag"></td>
+            <td class="col-flag">○</td>
             <td class="col-benefit"></td>
         </tr>
     </tbody>
