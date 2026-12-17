@@ -1,22 +1,49 @@
 <style>
-/* Soraca対象店舗一覧（このページ専用。.soraca-list の中だけに効きます） */
+/* Soraca対象店舗一覧（このページ専用。.soraca-list の中だけに効きます）
+   色・余白・角丸・動きは「基礎デザイン」（Color / Layout / Object Style / Motion）に準拠 */
+.soraca-list{
+/* 色指定 */
+--ka-sky-500:#00BFF2;
+--ka-sky-50:#F0FCFF;
+--ka-blue-500:#07185C;
+--ka-blue-50:#EAECF5;
+--grey-100:#F7F7F8;
+--grey-200:#DDDDDF;
+--grey-300:#A6A8B0;
+--grey-400:#6E7281;
+--grey-500:#3E414C;
+/* 角の丸み */
+--radius-s:8px;
+--radius-l:16px;
+--radius-full:9999px;
+/* モーション（機能的：Expo 1 標準） */
+--ease-expo1:cubic-bezier(.3,0,.2,1);
+--duration:300ms;
+}
 .soraca-list [hidden]{
 display:none !important;
 }
 .soraca-list h2.heading-subtitle{
-margin-top:3em;
+margin-top:48px;
 scroll-margin-top:180px;
 }
 .soraca-list h3.heading-subtitle{
-margin-top:2em;
+margin-top:32px;
 scroll-margin-top:180px;
+}
+.soraca-list a,.soraca-list button,.soraca-list select,.soraca-list input{
+transition:color var(--duration) var(--ease-expo1),background-color var(--duration) var(--ease-expo1),border-color var(--duration) var(--ease-expo1);
+}
+.soraca-list a:focus-visible,.soraca-list button:focus-visible,.soraca-list select:focus-visible,.soraca-list input:focus-visible{
+outline:2px solid var(--ka-blue-500);
+outline-offset:2px;
 }
 /* 目次（スクリプトが動かないときだけ表示） */
 .soraca-list .soraca-toc{
-margin:1.5em 0;
-padding:1em 1.25em;
-background-color:#f5f7f8;
-border-radius:12px;
+margin:24px 0;
+padding:16px 24px;
+background-color:var(--grey-100);
+border-radius:var(--radius-l);
 }
 .soraca-list .soraca-toc ul{
 list-style:none;
@@ -27,124 +54,142 @@ padding:0;
 display:flex;
 flex-wrap:wrap;
 align-items:center;
-gap:.5em 1em;
-padding:.5em 0;
-border-bottom:1px dashed #d5dbdf;
+gap:8px 16px;
+padding:8px 0;
+border-bottom:1px dashed var(--grey-200);
 }
 .soraca-list .soraca-toc li:last-child{
 border-bottom:none;
 }
 .soraca-list .soraca-toc-airport{
-min-width:13em;
+min-width:208px;
 font-weight:bold;
+color:var(--ka-blue-500);
 }
 .soraca-list .soraca-toc-cats{
 display:flex;
 flex-wrap:wrap;
-gap:.5em;
+gap:8px;
 }
 .soraca-list .soraca-toc-cats a{
-padding:.25em .9em;
-border:1px solid currentColor;
-border-radius:999px;
+padding:4px 16px;
+border:1px solid var(--ka-blue-500);
+border-radius:var(--radius-full);
+color:var(--ka-blue-500);
 text-decoration:none;
 font-size:14px;
 }
+.soraca-list .soraca-toc-cats a:hover{
+background-color:var(--ka-blue-500);
+color:#fff;
+}
 /* フィルター */
 .soraca-list .soraca-filter{
-margin:1.5em 0 2em;
-padding:1em 1.25em;
-background-color:#f5f7f8;
-border-radius:12px;
+margin:24px 0 32px;
+padding:16px 24px;
+background-color:var(--grey-100);
+border-radius:var(--radius-l);
 }
 .soraca-list .soraca-filter-tabs{
 display:flex;
-border-bottom:1px solid #d5dbdf;
-margin-bottom:1em;
+border-bottom:1px solid var(--grey-200);
+margin-bottom:16px;
 }
 .soraca-list .soraca-filter-tabs button{
 flex:1;
-padding:.7em .5em;
+padding:12px 8px;
 background:none;
 border:none;
-border-bottom:3px solid transparent;
+border-bottom:4px solid transparent;
 margin-bottom:-1px;
-font-size:15px;
+font-size:16px;
 font-weight:bold;
-color:#5b6b76;
+color:var(--grey-400);
 cursor:pointer;
 white-space:nowrap;
 }
+.soraca-list .soraca-filter-tabs button:hover{
+color:var(--ka-blue-500);
+}
 .soraca-list .soraca-filter-tabs button.is-active{
-color:inherit;
-border-bottom-color:#00a0e9;
+color:var(--ka-blue-500);
+border-bottom-color:var(--ka-sky-500);
 }
 .soraca-list .soraca-filter-row{
 display:flex;
 flex-wrap:wrap;
 align-items:flex-end;
-gap:.75em 1.25em;
-margin-top:.75em;
+gap:12px 24px;
+margin-top:12px;
 }
 .soraca-list .soraca-filter-field{
 display:flex;
 flex-direction:column;
-gap:.25em;
-font-size:13px;
-color:#5b6b76;
+gap:4px;
+font-size:12px;
+color:var(--grey-400);
 }
 .soraca-list .soraca-filter-field select,.soraca-list .soraca-filter-field input{
-min-width:12em;
-padding:.5em .7em;
-border:1px solid #c9d3da;
-border-radius:8px;
+min-width:192px;
+padding:8px 12px;
+border:1px solid var(--grey-200);
+border-radius:var(--radius-s);
 background-color:#fff;
-font-size:15px;
-color:inherit;
+font-size:16px;
+color:var(--ka-blue-500);
 }
 .soraca-list .soraca-filter-field select:disabled{
-background-color:#eef1f3;
-color:#9aa7b0;
+background-color:var(--grey-100);
+color:var(--grey-300);
 }
 .soraca-list .soraca-filter-search{
 flex:1;
 }
 .soraca-list .soraca-filter-search input{
 width:100%;
+padding:8px 16px;
+border-radius:var(--radius-full);
 }
 .soraca-list .soraca-filter-check{
 display:flex;
 align-items:center;
-gap:.4em;
+gap:8px;
 font-size:14px;
+color:var(--ka-blue-500);
 cursor:pointer;
 }
 .soraca-list .soraca-filter-check input{
-width:18px;
-height:18px;
+width:16px;
+height:16px;
+accent-color:var(--ka-blue-500);
 }
 .soraca-list .soraca-filter-reset{
-background:none;
-border:none;
-padding:0;
+padding:4px 16px;
+background:#fff;
+border:1px solid var(--ka-blue-500);
+border-radius:var(--radius-full);
 font-size:14px;
-text-decoration:underline;
+color:var(--ka-blue-500);
 cursor:pointer;
-color:inherit;
+}
+.soraca-list .soraca-filter-reset:hover{
+background-color:var(--ka-blue-500);
+color:#fff;
 }
 .soraca-list .soraca-filter-count{
 margin-left:auto;
 font-weight:bold;
+color:var(--ka-blue-500);
 }
 .soraca-list .soraca-empty{
-padding:2em;
+padding:32px;
 text-align:center;
-color:#5b6b76;
+color:var(--grey-400);
 }
 /* 表（見た目の基本はサイト標準の tbl-data-01 に任せ、必要なところだけ上書き） */
 .soraca-list .tbl-soraca-wrap{
 overflow-x:auto;
-margin-top:1em;
+margin-top:16px;
 }
 .soraca-list .tbl-soraca{
 width:100%;
@@ -154,14 +199,12 @@ border-collapse:collapse;
 vertical-align:middle;
 }
 .soraca-list .tbl-soraca tr.floor-row > th{
-background-color:#f2f5f7 !important;
-color:#3f4d57 !important;
+background-color:var(--grey-100) !important;
+color:var(--grey-500) !important;
 font-size:14px !important;
 font-weight:normal !important;
 text-align:left !important;
-padding-top:8px !important;
-padding-bottom:8px !important;
-letter-spacing:.02em;
+padding:8px 16px !important;
 }
 .soraca-list .tbl-soraca td.col-name{
 font-size:16px;
@@ -171,17 +214,17 @@ font-weight:bold;
 text-decoration:underline;
 }
 .soraca-list .tbl-soraca .col-pay{
-width:11em;
+width:176px;
 text-align:center;
 white-space:nowrap;
 }
 .soraca-list .tbl-soraca .col-stamp{
-width:8em;
+width:128px;
 text-align:center;
 white-space:nowrap;
 }
 .soraca-list .tbl-soraca .col-benefit{
-width:16em;
+width:256px;
 }
 .soraca-list .stamp-text{
 position:absolute;
@@ -192,18 +235,22 @@ clip:rect(0 0 0 0);
 white-space:nowrap;
 }
 .soraca-list .soraca-none{
-color:#9aa7b0;
+color:var(--grey-300);
 }
 .soraca-list .soraca-note{
 display:block;
 font-size:12px;
-color:#5b6b76;
+font-weight:normal;
+color:var(--grey-400);
 }
 /* スマホ：1店舗＝1枚のカード */
 @media (max-width:767px){
+.soraca-list .soraca-filter{
+padding:16px;
+}
 .soraca-list .soraca-filter-tabs button{
-font-size:13px;
-padding:.7em .2em;
+font-size:14px;
+padding:12px 4px;
 }
 .soraca-list .soraca-filter-field{
 flex:1 1 100%;
@@ -230,22 +277,28 @@ margin:0 !important;
 .soraca-list .tbl-soraca thead{
 display:none !important;
 }
+/* フロアごとに角丸16pxのカードにまとめる */
+.soraca-list .tbl-soraca tr.floor-row{
+margin-top:16px !important;
+}
+.soraca-list .tbl-soraca tr.floor-row > th{
+border:1px solid var(--grey-200) !important;
+border-radius:var(--radius-l) var(--radius-l) 0 0;
+padding:8px 16px !important;
+}
 .soraca-list .tbl-soraca tr.shop-row{
 display:flex !important;
 flex-wrap:wrap;
 align-items:center;
-gap:6px 10px;
-border:1px solid #d5dbdf !important;
+gap:8px 12px;
+border:1px solid var(--grey-200) !important;
 border-top:none !important;
-padding:12px 14px !important;
+padding:12px 16px !important;
 background:#fff !important;
 }
-.soraca-list .tbl-soraca tr.floor-row{
-margin-top:14px !important;
-}
-.soraca-list .tbl-soraca tr.floor-row > th{
-border:1px solid #d5dbdf !important;
-padding:7px 14px !important;
+.soraca-list .tbl-soraca tr.shop-row:has(+ tr.floor-row),
+.soraca-list .tbl-soraca tr.shop-row:last-child{
+border-radius:0 0 var(--radius-l) var(--radius-l);
 }
 .soraca-list .tbl-soraca tr.shop-row > td{
 border:none !important;
@@ -276,18 +329,19 @@ height:auto;
 overflow:visible;
 clip:auto;
 display:inline-block;
-padding:2px 8px;
-border:1px solid #00a0e9;
-border-radius:4px;
-color:#0077b3;
+padding:4px 12px;
+border:1px solid var(--ka-sky-500);
+border-radius:var(--radius-full);
+background-color:var(--ka-sky-50);
+color:var(--ka-blue-500);
 font-size:12px;
-line-height:1.5;
+line-height:1.34;
 }
 .soraca-list .tbl-soraca tr.shop-row > td.col-pay{
 order:3;
 flex:0 0 auto;
-font-size:13px;
-color:#5b6b76;
+font-size:14px;
+color:var(--grey-400);
 }
 .soraca-list .tbl-soraca tr.shop-row > td.col-pay::before{
 content:"お支払い：";
@@ -298,23 +352,30 @@ order:4;
 flex:1 1 100%;
 margin-top:4px !important;
 padding:8px 12px !important;
-background:#eef7fc !important;
-border-left:3px solid #00a0e9 !important;
-border-radius:0 6px 6px 0;
-font-size:15px;
+background:var(--ka-sky-50) !important;
+border-left:4px solid var(--ka-sky-500) !important;
+border-radius:0 var(--radius-s) var(--radius-s) 0;
+font-size:16px;
 font-weight:bold;
 line-height:1.5;
+color:var(--ka-blue-500);
 }
 .soraca-list .tbl-soraca tr.shop-row > td.col-benefit::before{
 content:"Soraca優待";
 display:block;
 font-size:12px;
 font-weight:normal;
-color:#0077b3;
+color:var(--ka-blue-500);
 }
 /* 「－」だけの項目はカードでは省略 */
 .soraca-list .tbl-soraca tr.shop-row > td:has(> .soraca-none:only-child){
 display:none !important;
+}
+}
+/* 動きを減らす設定の人には、アニメーションを止める */
+@media (prefers-reduced-motion:reduce){
+.soraca-list *{
+transition:none !important;
 }
 }
 </style>
