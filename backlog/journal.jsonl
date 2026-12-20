@@ -1352,3 +1352,4 @@
 {"at": "2026-12-19T22:40:32+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-19T22:40:58+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "no-op: inbox empty, 13/13 blocked on human decisions, no blocker resolved"}
 {"at": "2026-12-20T00:20:32+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-20T00:20:42+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty (auto/propose/ask all empty)"}
