@@ -176,6 +176,31 @@ cursor:pointer;
 background-color:var(--ka-blue-500);
 color:#fff;
 }
+.soraca-list .soraca-filter-actions{
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+gap:12px 16px;
+margin-top:16px;
+padding-top:16px;
+border-top:1px solid var(--grey-200);
+}
+.soraca-list .soraca-filter-submit{
+min-width:160px;
+padding:12px 32px;
+background-color:var(--ka-blue-500);
+border:1px solid var(--ka-blue-500);
+border-radius:var(--radius-full);
+color:#fff;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+.soraca-list .soraca-filter-submit:hover{
+background-color:var(--ka-sky-500);
+border-color:var(--ka-sky-500);
+color:var(--ka-blue-500);
+}
 .soraca-list .soraca-filter-count{
 margin-left:auto;
 font-weight:bold;
@@ -257,6 +282,9 @@ flex:1 1 100%;
 }
 .soraca-list .soraca-filter-field select{
 width:100%;
+}
+.soraca-list .soraca-filter-submit{
+flex:1 1 100%;
 }
 .soraca-list .tbl-soraca-wrap{
 overflow-x:visible !important;
@@ -1943,7 +1971,8 @@ transition:none !important;
     root.dataset.filterReady = '1';
     var AIRPORTS = [['', 'すべての空港'], ['kix', '関西国際空港'], ['itm', '大阪国際空港（伊丹空港）'], ['ukb', '神戸空港']];
     var CATS = [['', 'すべて'], ['restaurant', 'レストラン'], ['shop', 'ショップ'], ['service', 'サービス']];
-    var state = { airport: '', cat: '', terminal: '', stamp: false, benefit: false, q: '' };
+    var EMPTY = { airport: '', cat: '', terminal: '', stamp: false, benefit: false, q: '' };
+    var state = Object.assign({}, EMPTY);  // いま表に反映している条件
     var rows = [].slice.call(root.querySelectorAll('.shop-row'));
     rows.forEach(function (r) {
       var s = r.closest('.soraca-section');
@@ -1951,9 +1980,10 @@ transition:none !important;
       r._text = (r.dataset.name || '').toLowerCase();
     });
 
-    // フィルターの部品を作る
-    var box = document.createElement('div');
+    // フィルターの部品を作る（条件は「検索」ボタンを押したときに反映）
+    var box = document.createElement('form');
     box.className = 'soraca-filter';
+    box.setAttribute('role', 'search');
     box.innerHTML =
       '<div class="soraca-filter-tabs" role="group" aria-label="種類">' +
       CATS.map(function (c) { return '<button type="button" data-cat="' + c[0] + '">' + c[1] + '</button>'; }).join('') +
@@ -1967,6 +1997,9 @@ transition:none !important;
       '<div class="soraca-filter-row">' +
       '<label class="soraca-filter-check"><input type="checkbox" data-f="benefit"> Soraca優待ありのみ</label>' +
       '<label class="soraca-filter-check"><input type="checkbox" data-f="stamp"> スタンプラリー対象のみ</label>' +
+      '</div>' +
+      '<div class="soraca-filter-actions">' +
+      '<button type="submit" class="soraca-filter-submit">検索</button>' +
       '<button type="button" class="soraca-filter-reset" hidden>条件をクリア</button>' +
       '<span class="soraca-filter-count" aria-live="polite"></span>' +
       '</div>';
@@ -1978,16 +2011,28 @@ transition:none !important;
     var tabs = [].slice.call(box.querySelectorAll('[data-cat]'));
     var selAirport = box.querySelector('[data-f="airport"]');
     var selTerminal = box.querySelector('[data-f="terminal"]');
+    var inpQ = box.querySelector('[data-f="q"]');
+    var chkStamp = box.querySelector('[data-f="stamp"]');
+    var chkBenefit = box.querySelector('[data-f="benefit"]');
+    var btnReset = box.querySelector('.soraca-filter-reset');
 
-    function fillTerminals() {
+    // 空港を選んだら、エリアの選択肢だけ入れ替える（表はまだ変えない）
+    function fillTerminals(airport) {
       var seen = [];
       rows.forEach(function (r) {
         var t = r.dataset.terminal;
-        if (t && r._airport === state.airport && seen.indexOf(t) < 0) seen.push(t);
+        if (t && r._airport === airport && seen.indexOf(t) < 0) seen.push(t);
       });
       selTerminal.innerHTML = '<option value="">すべてのエリア</option>' + seen.map(function (t) { return '<option>' + t + '</option>'; }).join('');
-      selTerminal.disabled = !state.airport || !seen.length;
-      state.terminal = '';
+      selTerminal.disabled = !airport || !seen.length;
+    }
+
+    function readForm() {
+      state.airport = selAirport.value;
+      state.terminal = selTerminal.disabled ? '' : selTerminal.value;
+      state.q = inpQ.value.trim().toLowerCase();
+      state.stamp = chkStamp.checked;
+      state.benefit = chkBenefit.checked;
     }
 
     function apply() {
@@ -2008,21 +2053,34 @@ transition:none !important;
       root.querySelector('.soraca-empty').hidden = shown > 0;
       box.querySelector('.soraca-filter-count').textContent = shown + '件';
       tabs.forEach(function (t) { var on = t.dataset.cat === state.cat; t.classList.toggle('is-active', on); t.setAttribute('aria-pressed', on); });
-      box.querySelector('.soraca-filter-reset').hidden = !(state.airport || state.cat || state.terminal || state.stamp || state.benefit || state.q);
+      btnReset.hidden = !(state.airport || state.cat || state.terminal || state.stamp || state.benefit || state.q);
     }
 
-    tabs.forEach(function (t) { t.addEventListener('click', function () { state.cat = t.dataset.cat; apply(); }); });
-    selAirport.addEventListener('change', function () { state.airport = selAirport.value; fillTerminals(); apply(); });
-    selTerminal.addEventListener('change', function () { state.terminal = selTerminal.value; apply(); });
-    box.querySelector('[data-f="stamp"]').addEventListener('change', function (e) { state.stamp = e.target.checked; apply(); });
-    box.querySelector('[data-f="benefit"]').addEventListener('change', function (e) { state.benefit = e.target.checked; apply(); });
-    box.querySelector('[data-f="q"]').addEventListener('input', function (e) { state.q = e.target.value.trim().toLowerCase(); apply(); });
-    box.querySelector('.soraca-filter-reset').addEventListener('click', function () {
-      state = { airport: '', cat: '', terminal: '', stamp: false, benefit: false, q: '' };
-      selAirport.value = ''; fillTerminals();
-      box.querySelector('[data-f="stamp"]').checked = false;
-      box.querySelector('[data-f="benefit"]').checked = false;
-      box.querySelector('[data-f="q"]').value = '';
+    // 検索結果の先頭へ移動（画面より下にあるときだけ）
+    function showResults() {
+      var first = root.querySelector('.soraca-airport:not([hidden]) h2, .soraca-empty:not([hidden])');
+      if (!first) return;
+      var top = first.getBoundingClientRect().top;
+      if (top > window.innerHeight * 0.8 || top < 0) {
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        first.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }
+    }
+
+    // 種類のタブはすぐに切り替える（そのとき入力中の条件も一緒に反映）
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function () { readForm(); state.cat = t.dataset.cat; apply(); });
+    });
+    selAirport.addEventListener('change', function () { fillTerminals(selAirport.value); });
+    // 「検索」ボタン（店舗名の欄で Enter を押しても同じ）
+    box.addEventListener('submit', function (e) {
+      e.preventDefault();
+      readForm(); apply(); showResults();
+    });
+    btnReset.addEventListener('click', function () {
+      state = Object.assign({}, EMPTY);
+      selAirport.value = ''; fillTerminals('');
+      chkStamp.checked = false; chkBenefit.checked = false; inpQ.value = '';
       apply();
     });
     apply();
