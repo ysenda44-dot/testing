@@ -131,3 +131,14 @@ const START = '<!-- GENERATED:START -->', END = '<!-- GENERATED:END -->';
 const next = cur.replace(new RegExp(`${START}[\\s\\S]*${END}`), `${START}\n${md.join('\n')}\n${END}`);
 writeFileSync(buildPath, next);
 console.log('wrote index.html and updated drupal/BUILD.md');
+
+// ---- 1ファイルで開ける版（CSS・画像を埋め込み）：dist/lny2027-preview.html ----
+import { mkdirSync } from 'node:fs';
+const mime = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', svg: 'image/svg+xml' };
+const dataUri = (p) => `data:${mime[p.split('.').pop()]};base64,${readFileSync(join(root, p)).toString('base64')}`;
+let single = html
+  .replace('<link rel="stylesheet" href="preview/kix-ui-mock.css">', `<style>\n${read('preview/kix-ui-mock.css')}</style>`)
+  .replace(/(src|href)="(images\/[^"]+)"/g, (_, a, p) => `${a}="${dataUri(p)}"`);
+mkdirSync(join(root, 'dist'), { recursive: true });
+writeFileSync(join(root, 'dist/lny2027-preview.html'), single);
+console.log('wrote dist/lny2027-preview.html');
