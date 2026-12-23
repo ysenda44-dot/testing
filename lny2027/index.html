@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KIX LUNAR NEW YEAR｜買って当てよう、お年玉！（試作）</title>
+<link rel="stylesheet" href="css/lny2027.css">
+<style>
+  /* ---- プレビュー専用：Drupal の既存ヘッダー／フッターの代わり。本番では不要 ---- */
+  body { margin: 0; background: #fff; }
+  .preview-site { background: #14195a; color: #fff; font: 14px/1.4 sans-serif; padding: 14px 16px; display: flex; justify-content: space-between; }
+  .preview-site small { opacity: .7; }
+  .preview-site--foot { margin-top: 0; justify-content: center; }
+</style>
+</head>
+<body>
+
+<div class="preview-site"><strong>KANSAI AIRPORTS</strong><small>既存サイトのヘッダー（Drupal・言語切替）</small></div>
+
+<!-- =====================================================================
+     ここから Drupal の本文に入れる範囲（CSS/JS は css/lny2027.css, js/lny2027.js）
+     ・スタイルはすべて .lny 配下に限定しているので、既存テーマとは干渉しない想定
+     ・「.lny-tbd」は未確定の項目。確定後に文言を差し替えてクラスを外す
+     ===================================================================== -->
+<div class="lny" id="lny2027">
+
+  <!-- ② KV -->
+  <section class="lny-kv" aria-label="キービジュアル">
+    <picture>
+      <source media="(min-width: 768px)" srcset="images/kv-pc.svg">
+      <img src="images/kv-sp.svg" width="750" height="560"
+           alt="KIX LUNAR NEW YEAR 2027年2月5日から2月14日 Shop &amp; Win Lucky Money!">
+    </picture>
+  </section>
+
+  <div class="lny-inner">
+    <header class="lny-title">
+      <p class="lny-title__en">KIX LUNAR NEW YEAR</p>
+      <h1 class="lny-title__ja">買って当てよう、お年玉！</h1>
+      <p class="lny-title__lead">その場で使える<br class="lny-sp">最大<strong>2万円分</strong>のお買物券が当たる！</p>
+      <!-- 開催状況（JSで表示。JSが無い環境では非表示のまま） -->
+      <p class="lny-status" hidden
+         data-msg-before="2月5日（金）スタート！ あと{days}日"
+         data-msg-eve="明日 2月5日（金）8:30 スタート！"
+         data-msg-today="本日開催 ｜ 受付 8:30〜18:30"
+         data-msg-open="本日開催中 ｜ 受付は 18:30 まで"
+         data-msg-closed="本日の受付は終了しました ｜ 明日 8:30 から"
+         data-msg-ended="本イベントは終了しました。たくさんのご参加ありがとうございました。"></p>
+    </header>
+
+    <!-- ページ内ナビ（提案） -->
+    <nav class="lny-nav" aria-label="ページ内リンク">
+      <a href="#lny-about">概要</a>
+      <a href="#lny-how">参加方法</a>
+      <a href="#lny-prize">景品</a>
+      <a href="#lny-map">会場MAP</a>
+      <a href="#lny-pick">おすすめ</a>
+      <a href="#lny-notes">注意事項</a>
+    </nav>
+  </div>
+
+  <!-- ③ キャンペーン概要 -->
+  <section class="lny-sec" id="lny-about">
+    <div class="lny-inner">
+      <h2 class="lny-h2">キャンペーン概要</h2>
+      <dl class="lny-about">
+        <div><dt>期間</dt><dd>2027年2月5日（金）〜2月14日（日）</dd></div>
+        <div><dt>受付時間</dt><dd>8:30〜18:30</dd></div>
+        <div><dt>会場</dt><dd>第1ターミナル 2階 国際線商業エリア<br>Plaza南 POP-UP会場</dd></div>
+        <div><dt>対象</dt><dd>T1国際線出国エリア本館エリアの対象店舗でのお買い物</dd></div>
+      </dl>
+      <p class="lny-center"><a class="lny-btn lny-btn--ghost" href="#lny-map">会場の場所を見る</a></p>
+    </div>
+  </section>
+
+  <!-- ④ 参加方法 -->
+  <section class="lny-sec lny-sec--tint" id="lny-how">
+    <div class="lny-inner">
+      <h2 class="lny-h2">参加方法はかんたん3ステップ</h2>
+      <ol class="lny-steps">
+        <li class="lny-step">
+          <span class="lny-step__no">STEP 1</span>
+          <svg class="lny-step__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 16h28l-2 26H12z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M17 16v-3a7 7 0 0 1 14 0v3" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+          <h3>対象店舗でお買い物</h3>
+          <p>レシート合算<strong>10,000円ごと</strong>に抽選1回</p>
+        </li>
+        <li class="lny-step">
+          <span class="lny-step__no">STEP 2</span>
+          <svg class="lny-step__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h24v36l-4-3-4 3-4-3-4 3-4-3-4 3z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 16h12M18 23h12M18 30h8" stroke="currentColor" stroke-width="3"/></svg>
+          <h3>レシートを抽選会場へ</h3>
+          <p>Plaza南 POP-UP会場<br><a href="#lny-map">場所を見る</a></p>
+        </li>
+        <li class="lny-step">
+          <span class="lny-step__no">STEP 3</span>
+          <svg class="lny-step__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20l16-10 16 10-16 10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M8 20v12l16 10 16-10V20M24 30v12" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="38" cy="40" r="4" fill="currentColor"/></svg>
+          <h3>ガラポンで抽選</h3>
+          <p>当たったお買物券は<strong>その場で使える</strong></p>
+        </li>
+      </ol>
+      <p class="lny-note lny-center">※ お一人様最大10回まで／ブティックのレシートも対象</p>
+    </div>
+  </section>
+
+  <!-- ⑤ 景品 -->
+  <section class="lny-sec" id="lny-prize">
+    <div class="lny-inner">
+      <h2 class="lny-h2">景品</h2>
+      <div class="lny-prize">
+        <ul class="lny-prize__list">
+          <li><span class="lny-rank lny-rank--a">A賞</span><span class="lny-prize__name">2万円分のお買物券</span><span class="lny-prize__qty">10名</span></li>
+          <li><span class="lny-rank lny-rank--b">B賞</span><span class="lny-prize__name">1万円分のお買物券</span><span class="lny-prize__qty">100名</span></li>
+          <li><span class="lny-rank lny-rank--c">C賞</span><span class="lny-prize__name">500円分のお買物券</span><span class="lny-prize__qty">5,600名</span></li>
+        </ul>
+        <figure class="lny-prize__img">
+          <img src="images/voucher.svg" width="600" height="240" loading="lazy" alt="KIX お買物券（500円券）のイメージ">
+          <figcaption>当たったお買物券は、その場で館内のお店で使えます</figcaption>
+        </figure>
+      </div>
+      <p class="lny-note lny-center">※ お買物券は一部店舗ではご利用いただけません</p>
+    </div>
+  </section>
+
+  <!-- ⑥ 抽選会場MAP -->
+  <section class="lny-sec lny-sec--tint" id="lny-map">
+    <div class="lny-inner">
+      <h2 class="lny-h2">抽選会場MAP</h2>
+      <p class="lny-center lny-lead">第1ターミナル 2階 国際線商業エリア<br class="lny-sp">「Plaza南 POP-UP会場」</p>
+      <a class="lny-map" href="images/map.svg" target="_blank" rel="noopener">
+        <img src="images/map.svg" width="800" height="520" loading="lazy" alt="館内MAP：抽選会場（Plaza南 POP-UP会場）の位置">
+        <span class="lny-map__zoom">タップで拡大</span>
+      </a>
+      <div class="lny-btns">
+        <a class="lny-btn" href="#" data-tbd="館内マップURL" data-lny-track="floormap">館内マップを見る</a>
+        <a class="lny-btn" href="#" data-tbd="対象店舗一覧URL" data-lny-track="shoplist">対象店舗一覧を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ KDF事前予約 ＋ ⑨ ブティック（提案：「対象になるレシート」として1セクションに統合） -->
+  <section class="lny-sec" id="lny-more">
+    <div class="lny-inner">
+      <h2 class="lny-h2">こんなレシートも抽選の対象です</h2>
+      <div class="lny-promos">
+        <article class="lny-promo lny-promo--kdf">
+          <p class="lny-promo__label">KIX DUTY FREE 事前予約</p>
+          <h3>事前予約で、もっとスムーズに</h3>
+          <p>出発前にオンラインで予約すれば、当日は受け取るだけ。受け取り時のレシートも抽選の対象です。</p>
+          <a class="lny-btn lny-btn--cyan" href="#" data-tbd="KDF事前予約サイトURL" data-lny-track="kdf">事前予約サイトはこちら</a>
+          <p class="lny-note">※ 対象期間内であれば、商品受取時のレシートも抽選会の対象になります</p>
+        </article>
+        <article class="lny-promo lny-promo--boutique">
+          <p class="lny-promo__label">ブランドブティック</p>
+          <h3>ご出発前に特別な出会いを。</h3>
+          <p>第1ターミナルのブランドブティックでのお買い物も抽選の対象です。</p>
+          <a class="lny-btn lny-btn--light" href="#" data-tbd="ブティック特設ページURL" data-lny-track="boutique">ブティックについて詳しく</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑧ 春節おすすめ（1店舗1枠） -->
+  <section class="lny-sec lny-sec--pink" id="lny-pick">
+    <div class="lny-inner">
+      <h2 class="lny-h2">春節おすすめ商品・特典</h2>
+      <p class="lny-center lny-lead">関空の各店舗から、春節にぴったりの限定商品や購入特典をご紹介します</p>
+      <ul class="lny-cards">
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="ミキハウス 干支「羊」シリーズ">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">干支限定＋ノベルティ</span>
+            <p class="lny-card__shop">ミキハウス 関西空港免税店</p>
+            <h3 class="lny-card__name">干支「羊」シリーズ</h3>
+            <p class="lny-card__desc">対象商品のご購入でオリジナルトートバッグをプレゼント</p>
+            <p class="lny-card__price">55,000円〜（税込）</p>
+            <p class="lny-card__term">期間：販売中・なくなり次第終了</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="おさるのジョージ ぬいぐるみとキーチェーン">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">関空店限定</span>
+            <p class="lny-card__shop">ユニバーサル・スタジオ・ストア 関西国際空港店</p>
+            <h3 class="lny-card__name">おさるのジョージ ぬいぐるみ／キーチェーン</h3>
+            <p class="lny-card__desc">関西国際空港店でしか買えないオリジナルグッズ</p>
+            <p class="lny-card__price">3,800円／2,800円（税込）</p>
+            <p class="lny-card__term">期間：販売中・品切れの際はご容赦ください</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="たまごっち ギフトセット">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">春節限定価格</span>
+            <p class="lny-card__shop">Anime hunt</p>
+            <h3 class="lny-card__name">たまごっち ギフトセット</h3>
+            <p class="lny-card__desc">当店通常価格より10％OFF。1日5セット限定</p>
+            <p class="lny-card__price"><s>4,700円</s> → 4,230円（免税価格）</p>
+            <p class="lny-card__term">期間：2月4日〜2月10日</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="ミニシェーバーと鼻毛カッター">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">購入特典</span>
+            <p class="lny-card__shop">JapanTech 関西空港店</p>
+            <h3 class="lny-card__name">時計・カメラご購入でプレゼント</h3>
+            <p class="lny-card__desc">対象商品のご購入でミニシェーバーまたは鼻毛カッター</p>
+            <p class="lny-card__price">時計30万円以上／カメラ4万円以上</p>
+            <p class="lny-card__term">期間：2月1日〜2月14日・なくなり次第終了</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="扇子と箸セット">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">購入特典</span>
+            <p class="lny-card__shop">いっぴんさん。関西空港店</p>
+            <h3 class="lny-card__name">春節ギフトプレゼント</h3>
+            <p class="lny-card__desc">1万円以上で扇子（先着10名）、2万円以上で箸セット（先着3名）。有田焼THREE RIVERSのセット購入でフィルター、西陣織7,000円購入で特製ハガキ（先着40名）も</p>
+            <p class="lny-card__price">1万円以上／2万円以上 ほか</p>
+            <p class="lny-card__term">期間：2月1日〜2月14日・なくなり次第終了</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="招き猫ラバーキーホルダー">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">日本限定・購入特典</span>
+            <p class="lny-card__shop">KawaiiBuzz</p>
+            <h3 class="lny-card__name">招き猫ラバーキーホルダー</h3>
+            <p class="lny-card__desc">3個以上ご購入でミニタオル（先着20名）</p>
+            <p class="lny-card__price">1個 1,200円</p>
+            <p class="lny-card__term">期間：2月6日〜2月14日・なくなり次第終了</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="宇治抹茶ボンボンアソート">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">季節限定</span>
+            <p class="lny-card__shop">福寿園 関西国際空港店</p>
+            <h3 class="lny-card__name">宇治抹茶ボンボンアソート</h3>
+            <p class="lny-card__desc">濃茶トリュフと抹茶みつの2種。木箱入り・風呂敷包み</p>
+            <p class="lny-card__price">6,264円（税込）</p>
+            <p class="lny-card__term">期間：2月1日〜3月14日・なくなり次第終了</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+        <li class="lny-card">
+          <img class="lny-card__img" src="images/product-placeholder.svg" width="400" height="400" loading="lazy" alt="セガフレード・カフェのタンブラー">
+          <div class="lny-card__body">
+            <span class="lny-card__tag">割引</span>
+            <p class="lny-card__shop">セガフレード・カフェ</p>
+            <h3 class="lny-card__name">3,000円以上で10％OFF</h3>
+            <p class="lny-card__desc">コーヒー豆やタンブラーなどのお買い物が10％OFF。他の割引との併用不可</p>
+            <p class="lny-card__price">3,000円以上のご購入</p>
+            <p class="lny-card__term">期間：2月1日〜2月14日</p>
+            <p class="lny-card__loc"><span class="lny-tbd">店舗の場所：要確認</span></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ⑩ 注意事項 -->
+  <section class="lny-sec" id="lny-notes">
+    <div class="lny-inner">
+      <h2 class="lny-h2">注意事項</h2>
+      <div class="lny-acc">
+        <details>
+          <summary>抽選について</summary>
+          <ul>
+            <li>対象店舗でのお買い上げレシート合算10,000円ごとに抽選1回となります。<span class="lny-tbd">税込／免税価格の扱い、合算できるレシートの日付・期間：要確認</span></li>
+            <li>抽選はお一人様最大10回までです。</li>
+            <li>抽選の受付は2027年2月5日（金）〜2月14日（日）の8:30〜18:30です。</li>
+            <li>ブランドブティックのレシートも対象です。</li>
+            <li>KIX DUTY FREE事前予約の商品受取時のレシートも対象です。<span class="lny-tbd">「対象期間内」が予約日・受取日のどちらか：要確認</span></li>
+          </ul>
+        </details>
+        <details>
+          <summary>景品・お買物券について</summary>
+          <ul>
+            <li>お買物券は一部店舗ではご利用いただけません。<span class="lny-tbd">利用できない店舗：要確認</span></li>
+            <li><span class="lny-tbd">お買物券の有効期限：要確認</span></li>
+            <li><span class="lny-tbd">現金との交換・おつりの扱い：要確認</span></li>
+          </ul>
+        </details>
+        <details>
+          <summary>掲載商品・特典について</summary>
+          <ul>
+            <li>掲載の価格・特典内容は掲載時点のものです。</li>
+            <li>数量限定の商品・特典は、なくなり次第終了となります。</li>
+            <li>画像はイメージです。</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑪ 主催 -->
+  <footer class="lny-foot">
+    <div class="lny-inner">主催：関西エアポート株式会社</div>
+  </footer>
+
+  <!-- スマホ用：会場MAPへの固定ボタン（提案。KV・MAP・フッターが見えている間は隠す） -->
+  <a class="lny-fab" href="#lny-map" data-lny-track="fab_map">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+    抽選会場MAP
+  </a>
+
+</div>
+<!-- ===================== ここまで Drupal の本文に入れる範囲 ===================== -->
+
+<div class="preview-site preview-site--foot"><small>既存サイトのフッター（Drupal）</small></div>
+
+<script src="js/lny2027.js" defer></script>
+</body>
+</html>

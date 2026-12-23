@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="80%"><stop offset="0" stop-color="#dc2433"/><stop offset="1" stop-color="#7a0913"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".55" stop-color="#f3c34f"/><stop offset="1" stop-color="#c78d1c"/></linearGradient>
+    <pattern id="env" width="150" height="185" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <rect x="14" y="14" width="116" height="155" rx="12" fill="#c3132a" stroke="#ea5563" stroke-width="2"/>
+      <circle cx="72" cy="76" r="18" fill="none" stroke="#f3c34f" stroke-opacity=".55" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="600" fill="url(#bg)"/>
+  <rect width="1440" height="600" fill="url(#env)" opacity=".5"/>
+  <rect x="300" y="110" width="840" height="350" rx="32" fill="#6e0710" opacity=".6"/>
+  <text x="720" y="190" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="48" font-weight="700" fill="url(#gold)">2027.2.5 – 2.14</text>
+  <text x="720" y="315" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="104" font-weight="900" fill="url(#gold)">KIX LUNAR NEW YEAR</text>
+  <text x="720" y="400" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="40" font-weight="700" fill="#fff">Shop &amp; Win Lucky Money!</text>
+  <rect y="552" width="1440" height="48" fill="#000" opacity=".4"/>
+  <text x="720" y="584" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="22" fill="#fff">PLACEHOLDER：委託先納品のKV（PC用）に差し替え</text>
+</svg>

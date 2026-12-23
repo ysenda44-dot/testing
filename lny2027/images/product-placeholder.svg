@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#eef0f6"/>
+  <g fill="none" stroke="#b6bccd" stroke-width="10" stroke-linejoin="round">
+    <rect x="120" y="130" width="160" height="120" rx="12"/>
+    <path d="M130 240 l50 -55 l40 40 l25 -25 l35 40"/>
+  </g>
+  <circle cx="245" cy="165" r="14" fill="#b6bccd"/>
+  <text x="200" y="300" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="24" fill="#8a91a6">商品画像（1:1）</text>
+</svg>
