@@ -1,0 +1,38 @@
+{
+  "_note": "Layout Builder のフォームに入力する内容。プレビュー（tools/build-preview.mjs）と BUILD.md の入力表はこのファイルから作る",
+  "pageNav": [
+    { "label": "概要", "href": "#lny-about" },
+    { "label": "参加方法", "href": "#lny-how" },
+    { "label": "景品", "href": "#lny-prize" },
+    { "label": "会場MAP", "href": "#lny-map" },
+    { "label": "おすすめ", "href": "#lny-pick" },
+    { "label": "注意事項", "href": "#lny-notes" }
+  ],
+  "steps": [
+    { "icon": "colors_shopping", "title": "STEP 1　対象店舗でお買い物", "text": "<p>レシート合算<strong>10,000円ごと</strong>に抽選1回</p>" },
+    { "icon": "colors_map", "title": "STEP 2　レシートを抽選会場へ", "text": "<p>Plaza南 POP-UP会場<br><a href=\"#lny-map\">場所を見る</a></p>" },
+    { "icon": "colors_events", "title": "STEP 3　ガラポンで抽選", "text": "<p>当たったお買物券は<strong>その場で使える</strong></p>" }
+  ],
+  "receipts": [
+    {
+      "bg": "bg-blue-50",
+      "title": "KIX DUTY FREE 事前予約",
+      "text": "<p class=\"text-align-center\"><strong>事前予約で、もっとスムーズに</strong></p><p>出発前にオンラインで予約すれば、当日は受け取るだけ。受け取り時のレシートも抽選の対象です。</p><p class=\"text-align-center\"><a class=\"link-btn ga_click-lny2027-exterallink-kdf\" data-ga-category=\"lny2027\" data-ga-action=\"exterallink\" data-ga-label=\"kdf\" href=\"https://www.kixdutyfree.jp/?utm_source=KIXHP&amp;utm_medium=banner&amp;utm_campaign=KIXHP_jp_lny2027_KDFHP&amp;utm_id=unpaid\" target=\"_blank\" data-tbd=\"utm_campaign の値\">事前予約サイトはこちら</a></p><p class=\"lny-note\">※ 対象期間内であれば、商品受取時のレシートも抽選会の対象になります</p>"
+    },
+    {
+      "bg": "bg-grey-100",
+      "title": "ブランドブティック",
+      "text": "<p class=\"text-align-center\"><strong>ご出発前に特別な出会いを。</strong></p><p>第1ターミナルのブランドブティックでのお買い物も抽選の対象です。</p><p class=\"text-align-center\"><a class=\"link-btn secondary ga_click-lny2027-click-boutique\" data-ga-category=\"lny2027\" data-ga-action=\"click\" data-ga-label=\"boutique\" href=\"/shop-and-dine/shop/boutique\">ブティックについて詳しく</a></p>"
+    }
+  ],
+  "picks": [
+    { "image": "images/products/p1.jpg", "alt": "ミキハウス 干支「羊」シリーズ", "tag": "干支限定＋ノベルティ", "shop": "ミキハウス 関西空港免税店", "title": "干支「羊」シリーズ", "desc": "対象商品のご購入でオリジナルトートバッグをプレゼント", "price": "55,000円〜（税込）", "term": "期間：販売中・なくなり次第終了" },
+    { "image": "images/products/p2.jpg", "alt": "おさるのジョージ ぬいぐるみとキーチェーン", "tag": "関空店限定", "shop": "ユニバーサル・スタジオ・ストア 関西国際空港店", "title": "おさるのジョージ ぬいぐるみ／キーチェーン", "desc": "関西国際空港店でしか買えないオリジナルグッズ", "price": "3,800円／2,800円（税込）", "term": "期間：販売中・品切れの際はご容赦ください" },
+    { "image": "images/products/p3.jpg", "alt": "たまごっち ギフトセット", "tag": "春節限定価格", "shop": "Anime hunt", "title": "たまごっち ギフトセット", "desc": "当店通常価格より10％OFF。1日5セット限定", "price": "4,700円 → 4,230円（免税価格）", "term": "期間：2月4日〜2月10日" },
+    { "image": "images/products/p4.jpg", "alt": "ミニシェーバー", "tag": "購入特典", "shop": "JapanTech 関西空港店", "title": "時計・カメラご購入でプレゼント", "desc": "対象商品のご購入でミニシェーバーまたは鼻毛カッター", "price": "時計30万円以上／カメラ4万円以上", "term": "期間：2月1日〜2月14日・なくなり次第終了" },
+    { "image": "images/products/p5.jpg", "alt": "扇子と箸セット", "tag": "購入特典", "shop": "いっぴんさん。関西空港店", "title": "春節ギフトプレゼント", "desc": "1万円以上で扇子（先着10名）、2万円以上で箸セット（先着3名）。有田焼THREE RIVERSのセット購入でフィルター、西陣織7,000円購入で特製ハガキ（先着40名）も", "price": "1万円以上／2万円以上 ほか", "term": "期間：2月1日〜2月14日・なくなり次第終了" },
+    { "image": "images/products/p6.jpg", "alt": "招き猫ラバーキーホルダー", "tag": "日本限定・購入特典", "shop": "KawaiiBuzz", "title": "招き猫ラバーキーホルダー", "desc": "3個以上ご購入でミニタオル（先着20名）", "price": "1個 1,200円", "term": "期間：2月6日〜2月14日・なくなり次第終了" },
+    { "image": "images/products/p7.jpg", "alt": "宇治抹茶ボンボンアソート", "tag": "季節限定", "shop": "福寿園 関西国際空港店", "title": "宇治抹茶ボンボンアソート", "desc": "濃茶トリュフと抹茶みつの2種。木箱入り・風呂敷包み", "price": "6,264円（税込）", "term": "期間：2月1日〜3月14日・なくなり次第終了" },
+    { "image": "images/products/p8.jpg", "alt": "セガフレード・カフェのタンブラー", "tag": "割引", "shop": "セガフレード・カフェ", "title": "3,000円以上で10％OFF", "desc": "コーヒー豆やタンブラーなどのお買い物が10％OFF。他の割引との併用不可", "price": "3,000円以上のご購入", "term": "期間：2月1日〜2月14日" }
+  ]
+}

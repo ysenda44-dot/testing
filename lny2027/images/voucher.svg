@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
-  <rect width="600" height="240" rx="10" fill="#8e1420"/>
-  <rect x="12" y="12" width="576" height="216" rx="6" fill="none" stroke="#d9a520" stroke-width="3"/>
-  <rect x="12" y="12" width="110" height="34" fill="#e6337f"/>
-  <text x="67" y="36" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="18" font-weight="700" fill="#fff">SAMPLE</text>
-  <text x="300" y="80" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="24" fill="#f3d58a">KIX お買物券</text>
-  <text x="300" y="160" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="76" font-weight="900" fill="#fff">¥500</text>
-  <text x="300" y="205" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, IPAGothic, Meiryo, sans-serif" font-size="15" fill="#f3d58a">※イメージ。実物のお買物券画像に差し替え</text>
-</svg>
