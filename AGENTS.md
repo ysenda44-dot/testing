@@ -135,6 +135,14 @@ considered message.
   applied its own rules to a made-up "invoice due Friday" fixture and
   promoted it to the top of the executor's queue. Demonstrate on a scratch
   copy (`TMPDIR`), never on the live backlog.
+- **Airport-site pages (KIX/ITM/UKB) are pasted into Drupal, not deployed as
+  static files.** Before building one, plan for text blocks and the site's
+  standard components, scope all CSS under one wrapper, and do not depend on
+  exact tags surviving the editor (`<th>` may come back as `<td>`). PR #10
+  was first built as a standalone page, then rebuilt around components 27
+  minutes later (fdd6fe8 -> 3172d0b); PR #8 needed 8c620c7 for the `<th>`
+  case; PR #9's script watches for blocks Drupal adds late. Component names
+  and paste steps: `lny2027/drupal/BUILD.md` on PR #10's branch.
 - The container is ephemeral and the repo is re-cloned each session. Anything
   not committed and pushed is gone.
 - **The distiller cannot see the user's conversations at all.** Each scheduled
