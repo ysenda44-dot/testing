@@ -1390,3 +1390,4 @@
 {"at": "2026-12-22T22:41:10+00:00", "event": "update", "id": "wl_79763196", "changed": {}, "note": "refreshed stale evidence: ended events 6 -> 11 of 20, read from the PR branch events.js"}
 {"at": "2026-12-22T22:41:10+00:00", "event": "update", "id": "wl_e383aa8d", "changed": {"autonomy": ["propose", "ask"]}, "note": "domain check finished 2026-12-17; remaining work is a ready decision, which AGENTS.md classes as ask"}
 {"at": "2026-12-22T22:41:10+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "inbox empty; 13/13 blocked on human; refreshed wl_79763196, wl_e383aa8d"}
+{"at": "2026-12-23T00:20:41+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
