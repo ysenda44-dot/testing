@@ -81,8 +81,12 @@ considered message.
 - `wl next` returns `ready` and `in_progress` only. An `inbox` item is
   untriaged -- no one has confirmed it is wanted or doable -- so no agent
   acts on one. Pass `--status inbox` explicitly if you are triaging.
-- An empty executor queue is a normal state, not a fault. It means the
-  prioritiser has not triaged anything yet, or everything is blocked.
+- An empty executor queue is a normal state, but **only the unfiltered
+  `python3 engine/wl.py next` proves it is empty.** The executor Routine's
+  stored prompt still filters on `auto`/`propose` (wl_f4b1d499), which hides
+  `ask` items: the two 2026-12-24 firings reported "queue empty" with
+  wl_f2623489 (due 2027-01-10) ready at the top, as four firings on
+  2026-10-23/24 did with wl_01a677eb.
 - **`ask` does not mean the executor ignores the item.** It may investigate
   and write up options; it may not decide. Its queue therefore includes
   `--autonomy ask`. Once investigated, an `ask` item goes to `blocked` with
