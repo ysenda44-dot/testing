@@ -38,9 +38,14 @@ wl_e971eb7b sit at the top of the list for 40 days with `attempts: 0`.
 That queue is `ready` and `in_progress` only. `inbox` items are deliberately
 excluded -- nobody has yet checked whether they are wanted, well-specified,
 or even doable, and acting on one is how the machine ends up confidently
-doing the wrong thing. If the queue is empty, that is a real and acceptable
-result: record the heartbeat, say the backlog has nothing triaged, and stop.
-Do not go looking for work outside it.
+doing the wrong thing.
+
+If the queue looks empty, run `python3 engine/wl.py next` with no
+`--autonomy` flags before believing it. The Routine's stored prompt may give
+you a query without `--autonomy ask`; this file's query wins. If the
+unfiltered command lists an item, take it. If it prints `(nothing)`, that is
+a real and acceptable result: say so in the end heartbeat's note and stop. Do
+not go looking for work outside the queue.
 
 Take the top item. Skip an item only if it is genuinely un-startable right
 now (its dependency is unmet) — in which case mark it blocked with a real
