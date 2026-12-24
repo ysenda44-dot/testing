@@ -1406,3 +1406,4 @@
 {"at": "2026-12-23T22:41:15+00:00", "event": "update", "id": "wl_f2623489", "changed": {"status": ["inbox", "ready"]}, "note": "triage: executor can draft URL/utm options now; human picks one before 2027-01-10"}
 {"at": "2026-12-23T22:41:15+00:00", "event": "update", "id": "wl_d9e136b8", "changed": {"status": ["inbox", "blocked"]}, "note": "triage: remaining gaps are organiser terms and source assets only a human can supply"}
 {"at": "2026-12-23T22:41:19+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "triaged 2: wl_f2623489 ready (top), wl_d9e136b8 blocked on organiser terms; 14/15 active blocked on human; net_change +2 again"}
+{"at": "2026-12-24T00:20:37+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
