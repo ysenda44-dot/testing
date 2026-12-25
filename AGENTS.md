@@ -147,6 +147,13 @@ considered message.
   minutes later (fdd6fe8 -> 3172d0b); PR #8 needed 8c620c7 for the `<th>`
   case; PR #9's script watches for blocks Drupal adds late. Component names
   and paste steps: `lny2027/drupal/BUILD.md` on PR #10's branch.
+- **A firing cannot open ordinary websites.** The network policy rejects the
+  connection (proxy 403) for the three airport sites and even `example.com`
+  (checked 2026-12-25); this is not the site being down, so do not retry.
+  `WebSearch` does work: use it for URL patterns and official domains, and
+  record as unverified anything that needs the live page (whether a path is
+  free, what a page says now). The 2026-12-17 and 2026-12-25 executor runs
+  each found this out mid-task (wl_e383aa8d, wl_f2623489).
 - The container is ephemeral and the repo is re-cloned each session. Anything
   not committed and pushed is gone.
 - **The distiller cannot see the user's conversations at all.** Each scheduled
