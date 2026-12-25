@@ -1433,3 +1433,4 @@
 {"at": "2026-12-25T22:10:31+00:00", "event": "heartbeat", "agent": "harvester", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-25T22:10:53+00:00", "event": "harvest", "added": 0, "updated": [], "sources": ["inbox", "github", "git", "conversation-logs"], "unreachable": ["gmail", "calendar", "notion", "drive"], "note": "INBOX empty. Window since 2026-12-24T22:11Z. No PR/issue updates, comments or new commits in window except PR #2 (this branch). Open PRs #1/#3/#4/#5/#6/#8/#9/#10 already tracked. Closed #7 skipped (no commits after close). Session logs: only this firing's own. Gmail/Calendar/Notion/Drive connected at org level but not enabled in this session. GitHub via gh api."}
 {"at": "2026-12-25T22:10:53+00:00", "event": "heartbeat", "agent": "harvester", "phase": "end", "note": "0 added, 0 updated"}
+{"at": "2026-12-25T22:40:30+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "start", "note": "scheduled run"}
