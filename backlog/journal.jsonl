@@ -1421,3 +1421,4 @@
 {"at": "2026-12-24T22:41:19+00:00", "event": "update", "id": "wl_f4b1d499", "changed": {"value": [4, 5]}, "note": "value 4->5: the stale executor prompt now hides a deadline item (2 firings on 2026-12-24 reported empty); blocked_by now names the exact edits"}
 {"at": "2026-12-24T22:41:19+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "inbox empty; wl_f2623489 stays top but no executor run has taken it yet; wl_f4b1d499 value 4->5; 14/15 active blocked on human; net_change +2, positive for 3+ runs"}
 {"at": "2026-12-25T00:20:49+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-25T00:21:02+00:00", "event": "update", "id": "wl_f2623489", "changed": {"status": ["ready", "in_progress"]}, "note": "executor run"}
