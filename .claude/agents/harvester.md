@@ -53,6 +53,11 @@ event; if there is none, use the last 14 days).
    - open issues assigned to the user with no recent comment
    Capture each as its own item, tagged `stalled`, with the PR/issue URL as
    `--ref`.
+   A PR goes stale without any activity, so check the age of every open PR
+   each run, not only those updated in the window. A stale PR counts as
+   already tracked only if an item covers reviewing or closing the PR itself;
+   an item about one detail inside it does not. PR #9 went unfiled on
+   2026-12-24 and 12-25 because only its empty link had an item (wl_f8bb7995).
 2. **Gmail** — threads where the last message is not from the user and asks
    for something. Search rather than list: unread, `to:me`, questions.
 3. **Calendar** — meetings in the last window whose titles imply follow-up,
