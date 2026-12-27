@@ -1452,3 +1452,4 @@
 {"at": "2026-12-26T22:41:30+00:00", "event": "update", "id": "wl_f8bb7995", "changed": {}, "note": "blocker corrected: only en uses [shopList]; the other 4 languages use a STORE_PDF placeholder labelled PDF"}
 {"at": "2026-12-26T22:41:35+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "triaged wl_bf9a4b22 to ready (top): PR #9 has broken links in 4 languages and stale en; corrected wl_f8bb7995 blocker; 15/16 active blocked on human; net_change +3, positive for 3+ runs"}
 {"at": "2026-12-27T00:20:45+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
+{"at": "2026-12-27T00:20:57+00:00", "event": "update", "id": "wl_bf9a4b22", "changed": {"status": ["ready", "in_progress"]}, "note": "executor run"}
