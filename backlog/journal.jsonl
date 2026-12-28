@@ -1470,3 +1470,4 @@
 {"at": "2026-12-28T00:20:45+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty (confirmed with unfiltered next); all open items blocked on user decisions"}
 {"at": "2026-12-28T05:20:39+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
 {"at": "2026-12-28T05:20:50+00:00", "event": "heartbeat", "agent": "executor", "phase": "end", "note": "queue empty: unfiltered wl next returned nothing; 16 items blocked on user decisions"}
+{"at": "2026-12-28T14:33:41+00:00", "event": "heartbeat", "agent": "distiller", "phase": "start", "note": "scheduled run"}
