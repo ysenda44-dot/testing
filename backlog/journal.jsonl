@@ -1481,3 +1481,4 @@
 {"at": "2026-12-28T22:41:19+00:00", "event": "update", "id": "wl_e971eb7b", "changed": {"value": [5, 3]}, "note": "5->3: open since 2026-07-27, investigated 2026-09-06, no answer since; harvester works from GitHub without it. Was outranking a dated item on age boost"}
 {"at": "2026-12-28T22:41:19+00:00", "event": "update", "id": "wl_f4b1d499", "changed": {"value": [4, 3]}, "note": "4->3: its own blocker says not urgent; executor's unfiltered-next workaround held on every firing since 12-25"}
 {"at": "2026-12-28T22:41:23+00:00", "event": "heartbeat", "agent": "prioritizer", "phase": "end", "note": "inbox empty; QR URL item (due 01-10) now top of the blocked list; lowered two undated Routine chores; 16/16 active blocked on human; net_change +3, positive for 3+ runs"}
+{"at": "2026-12-29T00:20:33+00:00", "event": "heartbeat", "agent": "executor", "phase": "start", "note": "scheduled run"}
